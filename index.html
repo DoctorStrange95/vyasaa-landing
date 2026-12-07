@@ -4,28 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Primary SEO -->
-  <!-- Google headline: short, clear, both audiences — patients finding doctors + doctors looking for tools -->
-  <title>Find Verified Doctors Near You Worldwide | Vyasa</title>
-
-  <!-- Google snippet (155 chars): two hooks — patient booking & doctor digital tools -->
-  <meta name="description" content="Find verified doctors worldwide. Search by specialty or city, check booking availability, and visit each doctor’s public profile on Vyasa." />
-
-  <!-- Keywords: patient-side + doctor-side search intent -->
-  <meta name="keywords" content="find doctors near me, verified doctors, book doctor appointment online, doctor by specialty, doctor by city, credential-aware doctor profiles, Vyasa" />
+  <title>Vyasa | See a Doctor in Clinic, by Phone or Video · Verified Doctors</title>
+  <meta name="description" content="Find verified doctors and consult in clinic, by phone or by video. Doctors and clinics run OPD, prescriptions and patient records on Vyasa. Pharmacies and labs can join the network." />
+  <meta name="keywords" content="find doctors near me, online doctor consultation, video consultation, phone consultation, book doctor appointment, digital prescription, clinic software, OPD management, Vyasa" />
   <meta name="author" content="Vyasa" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.vyasaa.com/" />
 
-  <!-- Geo targeting -->
-  <meta name="geo.placename" content="Global" />
-  <meta name="language" content="English" />
-
-  <!-- Open Graph: shown on WhatsApp / Facebook / LinkedIn shares — warm, story-driven, both audiences -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.vyasaa.com/" />
-  <meta property="og:title" content="Vyasa Integrated Healthcare | Find Verified Doctors Worldwide" />
-  <meta property="og:description" content="A global health platform for patients and clinics. Find verified specialists, check booking availability, and connect directly through public profiles." />
+  <meta property="og:title" content="Vyasa | See a doctor today: in clinic, by phone or video" />
+  <meta property="og:description" content="Verified doctors, consultations in clinic, by phone or video, and prescriptions on your phone. One connected system for patients, doctors, clinics, pharmacies and labs." />
   <meta property="og:image" content="https://www.vyasaa.com/og-image.png" />
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
@@ -33,17 +22,13 @@
   <meta property="og:site_name" content="Vyasa Integrated Healthcare" />
   <meta property="og:locale" content="en_IN" />
 
-  <!-- Twitter / X: punchy, short, action-driven — one line per audience -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Vyasa | Verified Doctors Worldwide and Connected Care" />
-  <meta name="twitter:description" content="Find verified doctors, check booking availability, and connect directly through public profiles. One global platform for people and care teams." />
+  <meta name="twitter:title" content="Vyasa | See a doctor today: in clinic, by phone or video" />
+  <meta name="twitter:description" content="Verified doctors, phone and video consultations, prescriptions on your phone. One system for patients, doctors, clinics, pharmacies and labs." />
   <meta name="twitter:image" content="https://www.vyasaa.com/og-image.png" />
 
-  <!-- Theme -->
-  <meta name="theme-color" content="#060d1a" />
+  <meta name="theme-color" content="#0b1b33" />
 
-  <!-- Structured Data -->
-  <!-- Schema: Organization (brand identity for Google Knowledge Graph) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -51,7 +36,7 @@
     "name": "Vyasa Integrated Healthcare",
     "url": "https://www.vyasaa.com",
     "logo": "https://www.vyasaa.com/logo.svg",
-    "description": "Vyasa Integrated Healthcare connects people with verified doctors across specialties, with booking availability and public doctor profiles. Doctors and clinics get a digital workspace for prescriptions, patient records, and a personal booking page.",
+    "description": "Vyasa connects patients with verified doctors for consultations in clinic, by phone or by video, and gives doctors, clinics, pharmacies and labs one connected system for OPD, prescriptions and patient records.",
     "foundingDate": "2026",
     "areaServed": "Worldwide",
     "sameAs": [
@@ -61,7 +46,6 @@
     ]
   }
   </script>
-  <!-- Schema: WebSite — lets Google show brand name in breadcrumb instead of raw domain -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -71,1050 +55,558 @@
     "url": "https://www.vyasaa.com",
     "potentialAction": {
       "@type": "SearchAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://www.vyasaa.com/doctors?search={search_term_string}"
-      },
+      "target": { "@type": "EntryPoint", "urlTemplate": "https://www.vyasaa.com/doctors?search={search_term_string}" },
       "query-input": "required name=search_term_string"
     }
   }
   </script>
-  <!-- Schema: BreadcrumbList — overrides Google breadcrumb to show brand name, not raw URL -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "itemListElement": [{
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Vyasa Integrated Healthcare",
-      "item": "https://www.vyasaa.com"
-    }]
+    "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Vyasa Integrated Healthcare", "item": "https://www.vyasaa.com" }]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Do I pay Vyasa to see a doctor?", "acceptedAnswer": { "@type": "Answer", "text": "No. Finding and booking a doctor on Vyasa is free. You pay only the doctor's own consultation fee, directly to the doctor. Vyasa takes no commission." } },
+      { "@type": "Question", "name": "How do phone and video consultations work?", "acceptedAnswer": { "@type": "Answer", "text": "Choose phone or video and describe the problem. Doctors who take remote consultations get your request, and the first to accept gives you a time. For video you get a link to join from your phone; for phone the doctor calls you." } },
+      { "@type": "Question", "name": "How do I get my prescription?", "acceptedAnswer": { "@type": "Answer", "text": "The prescription your doctor writes appears in your Vyasa account under My records, in the same format the doctor prints. For phone and video consultations it arrives once the doctor confirms your payment." } },
+      { "@type": "Question", "name": "Are the doctors verified?", "acceptedAnswer": { "@type": "Answer", "text": "Every doctor is approved by the Vyasa team before their profile is shown to the public. Always check the doctor's profile, qualification and registration details before you book." } },
+      { "@type": "Question", "name": "I am a doctor. What do I need to start?", "acceptedAnswer": { "@type": "Answer", "text": "An email address. Create your account, add your clinic, timings and fee, and you get a booking page and QR code to share. Run your OPD, prescriptions and patient records from your phone or computer." } },
+      { "@type": "Question", "name": "When can pharmacies and labs receive orders?", "acceptedAnswer": { "@type": "Answer", "text": "Pharmacies and labs can create their profile now. Receiving prescriptions and lab orders from doctors is coming soon, and registered partners will be told first." } }
+    ]
   }
   </script>
 
-  <!-- Fonts: Figtree (headings) + Inter (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="icon" href="/logo.svg" type="image/svg+xml" />
   <link rel="icon" href="/logo.png" type="image/png" sizes="192x192" />
   <link rel="apple-touch-icon" href="/logo.png" />
-  <link rel="stylesheet" href="styles.css?v=20260725e" />
+  <link rel="preconnect" href="https://vyasa-os-backend.onrender.com" />
+  <link rel="stylesheet" href="home.css?v=20261207" />
 
   <!-- Google AdSense — site verification (ca-pub-1178392647946498) -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1178392647946498" crossorigin="anonymous"></script>
 </head>
-<body class="light-preview">
+<body>
 
-  <!-- NAV -->
-  <nav class="nav">
-    <div class="nav-inner">
-      <a href="/" class="logo" aria-label="Vyasa home">
-        <img src="logo.svg" alt="Vyasa" class="logo-img" width="36" height="36" />
-        <span class="logo-text">VYASA</span>
-      </a>
-      <div class="nav-actions">
-        <a href="/doctors" class="btn btn-ghost nav-hide-sm">Find a Doctor</a>
-        <a href="/labs" class="btn btn-ghost nav-hide-sm">For Partners</a>
-        <a href="https://app.vyasaa.com/login" target="_blank" rel="noopener noreferrer" class="btn btn-teal nav-for-doctors" aria-label="Register as a doctor on Vyasa Health OS">
-          <svg class="nav-hide-xs" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-          For Doctors
-        </a>
-        <a href="/resources" class="btn btn-primary">Resources</a>
-      </div>
-    </div>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-glow" aria-hidden="true"></div>
-    <div class="container hero-container">
-      <div class="hero-badge">
-        <span class="hero-badge-dot" aria-hidden="true"></span>
-        Care, clarity, and connection · Global
-      </div>
-      <h1 class="hero-headline">
-        Find the right doctor.<br />
-        Take the <em>next step with confidence.</em>
-      </h1>
-      <p class="hero-sub">
-        Search verified doctors by specialty or city, see booking availability, and connect directly through their public profile.
-      </p>
-    </div>
-  </section>
-
-  <!-- QUICK CARE PATHS -->
-  <section class="quick-care" aria-labelledby="quick-care-heading">
-    <div class="container">
-      <div class="quick-care-head">
-        <div>
-          <p class="section-label">Choose a care path</p>
-          <h2 id="quick-care-heading">What can we help you with?</h2>
+<!-- ───────────────────────── HEADER ───────────────────────── -->
+<header class="top">
+  <div class="wrap top-in">
+    <a href="/" class="brand" aria-label="Vyasa home"><img src="logo.svg" alt="" width="34" height="34" />VYASA</a>
+    <nav class="menu" aria-label="Main">
+      <a href="/doctors">Find a doctor</a>
+      <a href="#for-doctors">For doctors</a>
+      <a href="#for-clinics" class="wide-only">For clinics</a>
+      <a href="#for-partners">Pharmacies &amp; labs</a>
+      <details class="more">
+        <summary>More</summary>
+        <div class="more-list">
+          <a href="/resources">Health resources<small>Guides and local health information</small></a>
+          <a href="https://health.vyasaa.com" target="_blank" rel="noopener">Vyasa Health<small>Public health data for your district</small></a>
+          <a href="https://research.vyasaa.com" target="_blank" rel="noopener">Vyasa Research<small>Tools for community health workers</small></a>
+          <a href="#faq">Questions &amp; answers</a>
         </div>
-        <p>Simple starting points for people, providers, and care partners.</p>
+      </details>
+    </nav>
+    <div class="top-cta">
+      <a href="https://app.vyasaa.com/login" class="btn btn-line btn-sm">Sign in</a>
+      <a href="https://app.vyasaa.com/patient/ask" class="btn btn-primary btn-sm">Consult now</a>
+    </div>
+    <details class="burger">
+      <summary aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav class="burger-panel" aria-label="Mobile">
+        <a href="/doctors">Find a doctor</a>
+        <a href="#for-doctors">For doctors</a>
+        <a href="#for-clinics">For clinics &amp; hospitals</a>
+        <a href="#for-partners">Pharmacies &amp; labs</a>
+        <a href="/resources">Health resources</a>
+        <a href="#faq">Questions &amp; answers</a>
+        <a href="https://app.vyasaa.com/patient/ask" class="btn btn-primary">Consult now</a>
+        <a href="https://app.vyasaa.com/login" class="btn btn-line">Sign in</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main>
+
+<!-- ───────────────────────── HERO ───────────────────────── -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i aria-hidden="true"></i><span id="live-count">Verified doctors accepting patients</span></span>
+      <h1 id="hero-h">See a doctor today: <em>in clinic, on a call, or on video.</em></h1>
+      <p class="hero-sub">Vyasa connects patients with verified doctors, and gives doctors, clinics, pharmacies and labs one connected system, from booking to prescription.</p>
+
+      <form class="finder" action="/doctors" method="get" role="search" aria-label="Find a doctor">
+        <label>
+          <span>Speciality</span>
+          <select name="specialty" id="f-spec">
+            <option value="">Any speciality</option>
+            <option>General Medicine</option>
+            <option>Family Medicine</option>
+            <option>Obstetrics &amp; Gynaecology</option>
+            <option>Dermatology</option>
+            <option>Orthopaedics</option>
+            <option>ENT (Otorhinolaryngology)</option>
+          </select>
+        </label>
+        <label>
+          <span>City</span>
+          <input name="city" id="f-city" list="f-cities" placeholder="e.g. Burdwan" autocomplete="address-level2" />
+          <datalist id="f-cities"></datalist>
+        </label>
+        <button class="btn btn-dark" type="submit">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          Find doctors
+        </button>
+      </form>
+
+      <div class="hero-or">
+        <span>Not sure whom to see?</span>
+        <a href="https://app.vyasaa.com/patient/ask" class="btn btn-primary btn-sm">Ask nearby doctors →</a>
+        <a href="https://app.vyasaa.com/patient/ask?mode=video" class="btn-text">Video consult</a>
       </div>
-      <div class="quick-care-grid">
-        <a class="quick-care-card quick-care-primary" href="/doctors">
-          <span class="quick-care-icon" aria-hidden="true">✚</span>
-          <span class="quick-care-copy"><strong>Find a doctor</strong><small>Browse verified practitioners and live booking availability.</small></span>
-          <span class="quick-care-arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="quick-care-card" href="/labs">
-          <span class="quick-care-icon" aria-hidden="true">🔬</span>
-          <span class="quick-care-copy"><strong>For laboratories</strong><small>Grow through trusted doctor recommendations and relevant patient demand.</small></span>
-          <span class="quick-care-arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="quick-care-card" href="/pharmacy">
-          <span class="quick-care-icon" aria-hidden="true">💊</span>
-          <span class="quick-care-copy"><strong>For pharmacies</strong><small>Reach prescription-ready patients and build repeat local demand.</small></span>
-          <span class="quick-care-arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="quick-care-card" href="/resources">
-          <span class="quick-care-icon" aria-hidden="true">◌</span>
-          <span class="quick-care-copy"><strong>Health resources</strong><small>Understand local health information and services.</small></span>
-          <span class="quick-care-arrow" aria-hidden="true">→</span>
-        </a>
+
+      <div class="trust">
+        <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><b>Approved</b> doctor profiles</span>
+        <span><i class="rupee" aria-hidden="true">₹</i><b>Zero</b> commission</span>
+        <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>Prescription <b>on your phone</b></span>
       </div>
     </div>
-  </section>
 
-  <!-- FOR DOCTORS PORTAL -->
-  <section class="portal-section" id="sec-doctor-portal" aria-labelledby="portal-heading">
-    <div class="container">
-      <div class="portal-card reveal">
-        <div class="portal-glow" aria-hidden="true"></div>
-        <div class="portal-content">
-          <div class="portal-left">
-            <p class="section-label">For Doctors</p>
-            <h2 class="portal-headline" id="portal-heading">
-              Your clinic. Your booking link.<br />
-              <span class="headline-em">Zero commission.</span>
-            </h2>
-            <p class="portal-body">
-              Set your schedule, get a shareable booking page, and accept patients directly from one dashboard. It works for solo practitioners and multi-clinic setups.
-            </p>
-            <div class="portal-chips" role="list">
-              <span class="portal-chip" role="listitem">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg>
-                Digital prescriptions
-              </span>
-              <span class="portal-chip" role="listitem">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                Slot-based booking
-              </span>
-              <span class="portal-chip" role="listitem">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-                QR code for clinic
-              </span>
-              <span class="portal-chip" role="listitem">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
-                Multi-clinic support
-              </span>
-              <span class="portal-chip portal-chip-green" role="listitem">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                Zero commission
-              </span>
-            </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="phone-bar"><span>9:41</span><span>Vyasa</span></div>
+          <div class="ph-card">
+            <div class="ph-title">How do you want to consult?</div>
+            <div class="ph-modes"><span>🏥 Clinic</span><span>📞 Phone</span><span class="on">🎥 Video</span></div>
           </div>
-          <div class="portal-right">
-            <div class="portal-cta-card">
-              <p class="portal-cta-label">Start in 2 minutes</p>
-              <a href="https://app.vyasaa.com/login" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-lg portal-btn-full">
-                Register your practice
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </a>
-              <a href="https://app.vyasaa.com/login" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg portal-btn-full">
-                Already a member? Sign in
-              </a>
-              <div class="portal-trust">
-                <div class="portal-trust-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  Free to join
-                </div>
-                <div class="portal-trust-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  No credit card required
-                </div>
-                <div class="portal-trust-item">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  HIPAA-compliant
-                </div>
-              </div>
-            </div>
+          <div class="ph-card">
+            <div class="ph-radar"><div></div></div>
+            <div class="ph-title" style="text-align:center">Finding a doctor for you…</div>
+            <div class="ph-sub" style="text-align:center">Sent to General Medicine doctors</div>
+          </div>
+          <div class="ph-card ph-ok">
+            <div class="ph-row"><div class="ph-av">✓</div><div><div class="ph-title">A doctor accepted</div><div class="ph-sub">Video consult · today, 6:30 pm</div></div></div>
+            <span class="ph-btn">Join video call</span>
+          </div>
+          <div class="ph-card">
+            <div class="ph-rx"><i></i><div><div class="ph-title">Prescription ready</div><div class="ph-sub">Saved in My records</div></div></div>
           </div>
         </div>
+        <span class="ph-note">Illustration</span>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- SEE VYASA IN ACTION -->
-  <section class="action-section" aria-labelledby="action-heading">
-    <div class="container">
-      <div class="action-header">
-        <p class="section-label">In action</p>
-        <h2 class="action-heading" id="action-heading">See Vyasa in action</h2>
-        <p class="action-subtitle">A real look at the dashboard doctors use every day</p>
-      </div>
-
-      <div class="action-screenshots">
-
-        <div class="action-card reveal-left">
-          <div class="browser-frame">
-            <div class="browser-bar">
-              <span class="browser-dot bd-red"></span>
-              <span class="browser-dot bd-yellow"></span>
-              <span class="browser-dot bd-green"></span>
-              <span class="browser-url-pill">app.vyasaa.com/app/analytics</span>
-            </div>
-            <div class="browser-screen">
-              <img src="/assets/screenshots/analytics-preview.png"
-                   alt="Analytics dashboard"
-                   class="screenshot-img"
-                   onerror="this.style.display='none'"
-                   loading="lazy" />
-              <div class="screen-placeholder">
-                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="rgba(13,148,136,0.5)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
-                <div class="ph-title">Analytics</div>
-                <div class="ph-bar-group" aria-hidden="true">
-                  <div class="ph-bar" style="height:60%"></div>
-                  <div class="ph-bar" style="height:80%"></div>
-                  <div class="ph-bar" style="height:45%"></div>
-                  <div class="ph-bar" style="height:90%"></div>
-                  <div class="ph-bar" style="height:65%"></div>
-                  <div class="ph-bar" style="height:75%"></div>
-                </div>
-                <div class="ph-stat-row" aria-hidden="true">
-                  <div class="ph-stat"><div class="ph-num" data-count="124">0</div><div class="ph-lbl">OPD visits</div></div>
-                  <div class="ph-stat"><div class="ph-num" data-count="38">0</div><div class="ph-lbl">Bookings</div></div>
-                  <div class="ph-stat"><div class="ph-num" data-count="12">0</div><div class="ph-lbl">Referrals</div></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <p class="action-caption">
-            <strong>Analytics dashboard</strong> tracks OPD volume, visits, and referrals at a glance
-          </p>
-        </div>
-
-        <div class="action-card reveal-right">
-          <div class="browser-frame">
-            <div class="browser-bar">
-              <span class="browser-dot bd-red"></span>
-              <span class="browser-dot bd-yellow"></span>
-              <span class="browser-dot bd-green"></span>
-              <span class="browser-url-pill">app.vyasaa.com/app/bookings</span>
-            </div>
-            <div class="browser-screen">
-              <img src="/assets/screenshots/bookings-preview.png"
-                   alt="Booking requests"
-                   class="screenshot-img"
-                   onerror="this.style.display='none'"
-                   loading="lazy" />
-              <div class="screen-placeholder">
-                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="rgba(13,148,136,0.5)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                <div class="ph-title">Booking Requests</div>
-                <div class="ph-booking-list" aria-hidden="true">
-                  <div class="ph-booking-row">
-                    <div class="ph-booking-dot ph-dot-green"></div>
-                    <div class="ph-booking-info"><div class="ph-booking-name"></div><div class="ph-booking-time"></div></div>
-                    <div class="ph-booking-confirm">Confirm</div>
-                  </div>
-                  <div class="ph-booking-row">
-                    <div class="ph-booking-dot ph-dot-yellow"></div>
-                    <div class="ph-booking-info"><div class="ph-booking-name" style="width:80px"></div><div class="ph-booking-time" style="width:50px"></div></div>
-                    <div class="ph-booking-confirm">Confirm</div>
-                  </div>
-                  <div class="ph-booking-row">
-                    <div class="ph-booking-dot ph-dot-green"></div>
-                    <div class="ph-booking-info"><div class="ph-booking-name" style="width:65px"></div><div class="ph-booking-time" style="width:70px"></div></div>
-                    <div class="ph-booking-confirm">Confirm</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <p class="action-caption">
-            <strong>Booking requests</strong> let you confirm or decline patient requests in one tap
-          </p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- DOCTOR DIRECTORY -->
-  <section class="doctors-section" id="sec-doctors" aria-labelledby="doctors-heading">
-    <div class="container">
-      <div class="doctors-header">
-        <div class="doctors-header-text">
-          <p class="section-label">Book a Doctor</p>
-          <h2 class="section-title" id="doctors-heading">
-            Find &amp; Book a Doctor<br />
-            <em class="headline-em">Around the world</em>
-          </h2>
-          <p class="doctors-subtitle">Verified doctors with real-time slot availability. No middlemen, zero commission.</p>
-        </div>
-        <a href="https://app.vyasaa.com/login" target="_blank" rel="noopener noreferrer" class="btn btn-teal btn-lg doctors-join-btn">
-          Are you a doctor? Join free
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </a>
-      </div>
-
-      <!-- Featured Doctors Carousel -->
-      <div class="featured-doctors-section">
-        <div class="featured-header">
-          <h3 class="featured-title">Active Doctors</h3>
-          <p class="featured-subtitle">Doctors with open booking slots, accepting patients now</p>
-        </div>
-        <div class="carousel-container">
-          <div id="featured-carousel" class="featured-carousel" role="list" aria-label="Active doctors carousel"></div>
-          <button class="carousel-nav carousel-prev" id="carousel-prev" aria-label="Previous doctors" type="button">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 19l-7-7 7-7"/></svg>
-          </button>
-          <button class="carousel-nav carousel-next" id="carousel-next" aria-label="Next doctors" type="button">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19l7-7-7-7"/></svg>
-          </button>
-        </div>
-      </div>
-
-      <div class="doctor-discovery-bar reveal" aria-label="Browse doctors by specialty">
-        <div>
-          <p class="section-label">Start with what you need</p>
-          <h3>Care that feels easier to navigate.</h3>
-          <p>Browse all verified practitioners, filter by specialty or city, and book through the doctor’s own public page.</p>
-        </div>
-        <div class="doctor-discovery-actions">
-          <a class="discovery-chip" href="/doctors?specialty=General%20Medicine">General medicine</a>
-          <a class="discovery-chip" href="/doctors?specialty=Cardiologist">Heart care</a>
-          <a class="discovery-chip" href="/doctors?specialty=Pediatrician">Child care</a>
-          <a class="discovery-chip" href="/doctors">All doctors →</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- DOCTOR FAQs -->
-  <section class="faq-section" id="doctor-faqs" aria-labelledby="faq-heading">
-    <div class="container faq-layout">
+<!-- ───────────────────────── I AM A… ───────────────────────── -->
+<section class="who" aria-labelledby="who-h">
+  <div class="wrap">
+    <div class="head-row">
       <div>
-        <p class="section-label">Doctor directory FAQs</p>
-        <h2 class="section-title" id="faq-heading">Questions people ask before booking care.</h2>
-        <p class="faq-intro">Clear answers based on the public Vyasa doctor directory. For personal medical advice, consult a qualified clinician.</p>
-        <a href="/doctors" class="btn btn-outline">Search all doctors <span aria-hidden="true">→</span></a>
+        <p class="label">Start here</p>
+        <h2 class="h2" id="who-h">One platform. Choose who you are.</h2>
       </div>
-      <div class="faq-list">
-        <details open><summary>How do I find doctors near me on Vyasa?</summary><p>Open the doctor directory and search by name, specialty, city, or state. The directory helps you narrow public profiles to the care you are looking for.</p></details>
-        <details><summary>Can I search for a doctor by specialty?</summary><p>Yes. The directory includes specialty filters and links for common needs such as general medicine, cardiology, pediatrics, dermatology, orthopedics, gynecology, and more.</p></details>
-        <details><summary>How do I know whether a doctor is accepting bookings?</summary><p>Doctor cards and public profiles show booking availability when it is open. Select a profile to view the doctor’s public booking page and the available next steps.</p></details>
-        <details><summary>Are doctors on Vyasa verified?</summary><p>Vyasa’s directory is designed for verified practitioner profiles. Always review the doctor’s public profile, specialty, and registration information before booking.</p></details>
-        <details><summary>Where can I learn about health services in my area?</summary><p>Vyasa Health provides public health information and local insights. It is a starting point for learning, not a replacement for professional medical advice.</p></details>
-        <details><summary>Do I pay a commission to book through Vyasa?</summary><p>Vyasa’s public doctor directory is built to help people reach doctors directly. Any consultation fee, booking requirement, or payment detail is shown on the relevant doctor’s public page.</p></details>
-      </div>
+      <p class="lead" style="max-width:420px;margin:0">Each account opens the tools made for you, and everyone works on the same patient record.</p>
     </div>
-  </section>
-
-  <!-- CITIZEN RESOURCES -->
-  <section class="citizen-section" id="citizens" aria-labelledby="citizen-heading">
-    <div class="container citizen-layout">
-      <div class="citizen-intro reveal-left">
-        <p class="section-label">For citizens</p>
-        <h2 class="section-title" id="citizen-heading">Understand your health.<br /><em class="headline-em">Then act on it.</em></h2>
-        <p>Vyasa turns trusted public health information into useful starting points for everyday decisions. It supports your understanding without replacing your doctor’s advice.</p>
-        <a href="https://health.vyasaa.com" class="btn btn-primary btn-lg">Explore health information <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="resource-grid reveal-right">
-        <a class="resource-card" href="https://health.vyasaa.com" target="_blank" rel="noopener noreferrer">
-          <span class="resource-icon" aria-hidden="true">⌁</span>
-          <h3>Local health insights</h3>
-          <p>Explore public health patterns and services in your district.</p>
-          <span>Open Vyasa Health →</span>
-        </a>
-        <a class="resource-card" href="/doctors">
-          <span class="resource-icon" aria-hidden="true">+</span>
-          <h3>Find the right care</h3>
-          <p>Compare specialties, locations and live booking availability.</p>
-          <span>Browse doctors →</span>
-        </a>
-        <a class="resource-card" href="https://research.vyasaa.com" target="_blank" rel="noopener noreferrer">
-          <span class="resource-icon" aria-hidden="true">◌</span>
-          <h3>Health for communities</h3>
-          <p>Tools and research that help frontline teams learn and respond.</p>
-          <span>Explore research →</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRODUCTS -->
-  <section class="products" id="products" aria-labelledby="products-heading">
-    <div class="container">
-      <p class="section-label">Two platforms</p>
-      <h2 class="section-title" id="products-heading">Choose your tool</h2>
-      <div class="product-grid">
-
-        <!-- Vyasa Health -->
-        <a href="https://health.vyasaa.com" class="product-card product-health reveal-left" aria-label="Vyasa Health platform">
-          <div class="product-card-header">
-            <div class="product-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
-            </div>
-            <span class="product-tag">Free · Public</span>
-          </div>
-          <div class="product-number" aria-hidden="true">01</div>
-          <h3 class="product-name">Vyasa Health</h3>
-          <p class="product-desc">
-            A global public-health transparency platform. Explore local health indicators,
-            vaccination coverage, disease surveillance, hospital infrastructure,
-            nutrition, and air quality in one place.
-          </p>
-          <ul class="product-features">
-            <li>All states &amp; districts ranked by health score</li>
-            <li>IDSP weekly disease outbreak reports</li>
-            <li>Real-time feed from 13 official sources</li>
-            <li>Nearby hospital &amp; facility finder</li>
-          </ul>
-          <div class="product-cta" aria-hidden="true">
-            Explore the platform
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-          </div>
-        </a>
-
-        <!-- Vyasa Research -->
-        <a href="https://research.vyasaa.com" class="product-card product-research reveal-right" aria-label="Vyasa Research platform">
-          <div class="product-card-header">
-            <div class="product-icon" aria-hidden="true">
-              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-            </div>
-            <span class="product-tag research-tag">For health workers</span>
-          </div>
-          <div class="product-number" aria-hidden="true">02</div>
-          <h3 class="product-name">Vyasa Research</h3>
-          <p class="product-desc">
-            Offline-first community health records and form builder for frontline
-            health workers. Longitudinal patient tracking, custom analytics,
-            and seamless sync when connectivity returns.
-          </p>
-          <ul class="product-features">
-            <li>Custom form builder with conditional logic</li>
-            <li>Longitudinal patient records &amp; visit tracking</li>
-            <li>Works fully offline and syncs when online</li>
-            <li>Analytics dashboard &amp; data export</li>
-          </ul>
-          <div class="product-cta" aria-hidden="true">
-            Open research tools
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-          </div>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- PARTNERS -->
-  <section class="partner-section" id="partners" aria-labelledby="partner-heading">
-    <div class="container">
-      <div class="partner-heading reveal">
-        <p class="section-label">Build the care network</p>
-        <h2 class="section-title" id="partner-heading">Labs and pharmacies,<br /><em class="headline-em">let’s make care more connected.</em></h2>
-        <p>Tell us about your organisation. We’ll review your interest in joining the Vyasa care network.</p>
-      </div>
-      <div class="partner-choices">
-        <a class="partner-choice reveal-left" href="/labs">
-          <span class="partner-mark" aria-hidden="true">🔬</span>
-          <span><strong>Laboratory partner</strong><small>Open the lab partnership page and share your service coverage.</small></span>
-          <b aria-hidden="true">→</b>
-        </a>
-        <a class="partner-choice reveal-right" href="/pharmacy">
-          <span class="partner-mark" aria-hidden="true">💊</span>
-          <span><strong>Pharmacy partner</strong><small>Open the pharmacy partnership page and tell us about your network.</small></span>
-          <b aria-hidden="true">→</b>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- MISSION STRIP -->
-  <section class="mission" aria-labelledby="mission-heading">
-    <div class="container">
-      <div class="mission-inner">
-        <div class="mission-text">
-          <p class="section-label">The bigger picture</p>
-          <h2 class="mission-headline" id="mission-heading">
-            Better care begins with understanding the whole community.
-          </h2>
-          <p class="mission-body">
-            A consultation can reveal what one person needs. Population insights help us understand
-            what entire communities may need next. Vyasa connects public health information with the
-            everyday care journey, helping people, doctors, laboratories, and pharmacies make clearer,
-            more informed decisions together.
-          </p>
+    <div class="who-grid">
+      <article class="who-card patient">
+        <div class="who-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></div>
+        <h3>Patient</h3>
+        <p>Book a visit, or consult by phone or video. Your prescriptions and your family's records stay in one place.</p>
+        <div class="who-act">
+          <a class="btn btn-primary btn-sm" href="https://app.vyasaa.com/signup/patient">Create account</a>
+          <a class="btn-text" href="https://app.vyasaa.com/login?as=patient">Sign in</a>
         </div>
-        <div class="mission-numbers" role="list">
-          <div class="mission-stat" role="listitem">
-            <span class="mission-stat-value">Connected care</span>
-            <span class="mission-stat-label">Bringing people and care providers closer to the right next step.</span>
-          </div>
-          <div class="mission-stat" role="listitem">
-            <span class="mission-stat-value">Population insights</span>
-            <span class="mission-stat-label">Turning reliable public information into useful local context.</span>
-          </div>
+      </article>
+      <article class="who-card">
+        <div class="who-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg></div>
+        <h3>Doctor</h3>
+        <p>Run your practice from your phone: OPD queue, digital prescriptions, patient records and phone or video consults.</p>
+        <div class="who-act">
+          <a class="btn btn-dark btn-sm" href="https://app.vyasaa.com/register">Create account</a>
+          <a class="btn-text" href="https://app.vyasaa.com/login?as=solo">Sign in</a>
         </div>
+      </article>
+      <article class="who-card">
+        <div class="who-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2M10 6h4M10 10h4M10 14h4M10 18h4"/></svg></div>
+        <h3>Clinic / Hospital</h3>
+        <p>Several doctors, reception and nurses on one system, with shared records, OPD tokens and billing.</p>
+        <div class="who-act">
+          <a class="btn btn-dark btn-sm" href="https://app.vyasaa.com/org-register">Register clinic</a>
+          <a class="btn-text" href="https://app.vyasaa.com/login?as=clinic">Sign in</a>
+        </div>
+      </article>
+      <article class="who-card">
+        <div class="who-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg></div>
+        <h3>Pharmacy</h3>
+        <span class="soon">Orders coming soon</span>
+        <p>Create your pharmacy profile now. Soon: receive prescriptions from doctors near you.</p>
+        <div class="who-act">
+          <a class="btn btn-line btn-sm" href="https://app.vyasaa.com/signup/pharmacy">Register pharmacy</a>
+          <a class="btn-text" href="https://app.vyasaa.com/login?as=pharmacy">Sign in</a>
+        </div>
+      </article>
+      <article class="who-card">
+        <div class="who-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.5L4.5 19A2 2 0 0 0 6.2 22h11.6a2 2 0 0 0 1.7-3L14 9.5V2M8.5 2h7M7 16h10"/></svg></div>
+        <h3>Lab</h3>
+        <span class="soon">Orders coming soon</span>
+        <p>Create your lab profile now. Soon: receive test orders from doctors and send reports to patients.</p>
+        <div class="who-act">
+          <a class="btn btn-line btn-sm" href="https://app.vyasaa.com/signup/lab">Register lab</a>
+          <a class="btn-text" href="https://app.vyasaa.com/login?as=lab">Sign in</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── HOW A CONSULT WORKS ───────────────────────── -->
+<section class="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <p class="label">For patients</p>
+    <h2 class="h2" id="how-h">How a consultation works</h2>
+    <p class="lead">No phone calls to find a free doctor, no waiting for a reply. Ask once and a doctor near you accepts.</p>
+    <div class="steps" style="margin-top:34px">
+      <div class="step">
+        <h3>Choose how</h3>
+        <p>Tell us the problem and pick the way you want to consult.</p>
+        <div class="modes"><span>🏥 In clinic</span><span>📞 Phone</span><span>🎥 Video</span></div>
+      </div>
+      <div class="step">
+        <h3>A doctor accepts</h3>
+        <p>Your request goes to doctors of that speciality. The first to accept gives you a time, and you see it live.</p>
+      </div>
+      <div class="step">
+        <h3>Consult</h3>
+        <p>Visit the clinic, take the doctor's call, or join the video with one tap from your phone.</p>
+      </div>
+      <div class="step">
+        <h3>Get your prescription</h3>
+        <p>It appears in your account, the same copy the doctor prints. For phone and video, pay the doctor directly by UPI.</p>
       </div>
     </div>
-  </section>
+    <div class="how-cta">
+      <a href="https://app.vyasaa.com/patient/ask" class="btn btn-primary">Consult now</a>
+      <a href="/doctors" class="btn btn-line">Book a specific doctor</a>
+    </div>
+  </div>
+</section>
 
-  <!-- FOOTER -->
-  <nav class="care-dock" aria-label="Quick care navigation">
-    <a href="/"><span aria-hidden="true">⌂</span>Home</a>
-    <a href="/doctors"><span aria-hidden="true">✚</span>Doctors</a>
-    <a href="/labs"><span aria-hidden="true">🔬</span>Labs</a>
-    <a href="/pharmacy"><span aria-hidden="true">💊</span>Pharmacy</a>
-    <a href="/resources"><span aria-hidden="true">◌</span>Resources</a>
-  </nav>
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-brand">
-          <a href="/" class="logo" aria-label="Vyasa home">
-            <img src="logo.svg" alt="Vyasa" class="logo-img" width="36" height="36" />
-            <span class="logo-text">VYASA</span>
-          </a>
-          <p class="footer-tagline">Global Health Network</p>
-        </div>
-        <div class="footer-links">
-          <div class="footer-col">
-            <span class="footer-col-title">Platforms</span>
-            <a href="/resources">Resources</a>
-            <a href="https://research.vyasaa.com">Vyasa Research</a>
-            <a href="https://app.vyasaa.com">Doctor Portal</a>
-          </div>
-          <div class="footer-col">
-            <span class="footer-col-title">Company</span>
-            <a href="https://health.vyasaa.com/team">Team</a>
-            <a href="https://health.vyasaa.com/contact">Contact</a>
-            <a href="https://health.vyasaa.com/contribute">Contribute data</a>
-          </div>
-          <div class="footer-col">
-            <span class="footer-col-title">Legal</span>
-            <a href="https://health.vyasaa.com/privacy">Privacy policy</a>
-            <a href="https://health.vyasaa.com/cookies">Cookie policy</a>
-          </div>
-        </div>
+<!-- ───────────────────────── DOCTORS ───────────────────────── -->
+<section aria-labelledby="docs-h">
+  <div class="wrap">
+    <div class="head-row" style="margin-bottom:22px">
+      <div>
+        <p class="label">Doctors on Vyasa</p>
+        <h2 class="h2" id="docs-h">Meet doctors accepting patients</h2>
       </div>
-      <div class="footer-bottom">
-        <span>© <script>document.write(new Date().getFullYear())</script> Vyasa Integrated Healthcare. All rights reserved.</span>
-        <span>Built for health workers everywhere.</span>
+      <a href="/doctors" class="btn btn-line btn-sm">See all doctors →</a>
+    </div>
+    <div class="docs-strip" id="docs" role="list" aria-label="Doctors" aria-busy="true">
+      <div class="doc-skel"></div><div class="doc-skel"></div><div class="doc-skel"></div><div class="doc-skel"></div>
+    </div>
+    <div class="chips" aria-label="Browse by speciality">
+      <a href="/doctors?specialty=General%20Medicine">General medicine</a>
+      <a href="/doctors?specialty=Family%20Medicine">Family medicine</a>
+      <a href="/doctors?specialty=Dermatology">Skin</a>
+      <a href="/doctors?specialty=Obstetrics%20%26%20Gynaecology">Women's health</a>
+      <a href="/doctors?specialty=Orthopaedics">Bones &amp; joints</a>
+      <a href="/doctors?specialty=Ophthalmology">Eyes</a>
+      <a href="/doctors?specialty=Ayurveda">Ayurveda</a>
+      <a href="/doctors">All specialities →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── FOR DOCTORS ───────────────────────── -->
+<section class="pro" id="for-doctors" aria-labelledby="pro-h">
+  <div class="wrap pro-grid">
+    <div>
+      <p class="label">For doctors</p>
+      <h2 class="h2" id="pro-h">Your whole practice, on your phone.</h2>
+      <p class="lead">From the first booking to the final prescription, every step is in one place and saved to the same patient record.</p>
+      <div class="feats">
+        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>Today's OPD</h3><p>Tokens, waiting list and who's next, the same on every device.</p></div>
+        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Digital prescriptions</h3><p>Write quickly, print or share. The patient gets the same copy.</p></div>
+        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>Patient records</h3><p>Every patient has an MRN, with visits, vitals, allergies and history.</p></div>
+        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>Phone &amp; video consults</h3><p>Accept requests from nearby patients. Get paid directly by UPI.</p></div>
+        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Booking page &amp; QR</h3><p>Your own link and clinic QR code. Patients book, you confirm.</p></div>
+        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Billing</h3><p>Bills by MRN, line items, part payments and your price list.</p></div>
+      </div>
+      <div class="pro-cta">
+        <a href="https://app.vyasaa.com/register" class="btn btn-primary">Create doctor account</a>
+        <a href="https://app.vyasaa.com/login?as=solo" class="btn btn-line">Sign in</a>
       </div>
     </div>
-  </footer>
 
-  <!-- Doctor Directory Script -->
-  <script>
-  (function() {
-    const API = ['localhost', '127.0.0.1'].includes(window.location.hostname)
-      ? '/vyasa-api'
-      : 'https://vyasa-os-backend.onrender.com';
-    const PORTAL = 'https://app.vyasaa.com';
-    const COLORS = ['#06b6d4','#1B4F8A','#7C3AED','#D97706','#059669'];
-    let debounceTimer = null;
-    /* Wake Render free-tier server early so directory loads fast */
-    fetch(`${API}/health`).catch(() => {});
+    <div class="opd" aria-hidden="true">
+      <div class="opd-h"><div><b>Today's OPD</b><br /><small>Monday · Main clinic</small></div><small>Illustration</small></div>
+      <div class="opd-stats">
+        <div><b>18</b>Today</div><div><b>3</b>Waiting</div><div><b>5</b>Booked</div><div><b>10</b>Done</div>
+      </div>
+      <div class="opd-row">
+        <div class="opd-tok"><small>Token</small>11</div>
+        <div class="opd-who"><b>Patient A · 34y F</b><span>Fever 3 days · Returning</span></div>
+        <span class="opd-go">Start</span>
+      </div>
+      <div class="opd-row">
+        <div class="opd-tok"><small>Token</small>12</div>
+        <div class="opd-who"><b>Patient B · 61y M</b><span>BP follow-up · <span style="color:#b91c1c;font-weight:600">Allergy: Sulfa</span></span></div>
+        <span class="opd-tag" style="background:#f1f5f9;color:#475569">Waiting 12 min</span>
+      </div>
+      <div class="opd-row">
+        <div class="opd-tok vid"><small>Video</small>6:30</div>
+        <div class="opd-who"><b>Patient C · 27y F</b><span>Skin rash · Video consult</span></div>
+        <span class="opd-tag" style="background:#ede9fe;color:#5b21b6">Join</span>
+      </div>
+      <div class="opd-row">
+        <div class="opd-tok" style="background:#dcfce7;color:#166534"><small>Done</small>✓</div>
+        <div class="opd-who"><b>Patient D · 45y M</b><span>Phone consult</span></div>
+        <span class="opd-tag" style="background:#dcfce7;color:#166534">Paid ₹300</span>
+      </div>
+      <div class="opd-note">What a doctor sees on Vyasa</div>
+    </div>
+  </div>
+</section>
 
-    function initials(name) {
-      return name.split(' ').filter(Boolean).map(w => w[0]).join('').slice(0,2).toUpperCase();
-    }
-    function avatarColor(name) {
-      return COLORS[name.charCodeAt(0) % COLORS.length];
-    }
+<!-- ───────────────────────── CLINICS + PARTNERS ───────────────────────── -->
+<section aria-label="Clinics, pharmacies and labs">
+  <div class="wrap duo">
+    <div class="panel" id="for-clinics">
+      <p class="label">For clinics &amp; hospitals</p>
+      <h3>One system for the whole team</h3>
+      <p>Doctors, reception and nurses each get the screens they need, all working on the same patients.</p>
+      <ul class="ticks">
+        <li>Many doctors and many clinics under one organisation</li>
+        <li>Reception registers and gives tokens; doctors see the queue</li>
+        <li>One MRN per patient, shared across your clinics</li>
+        <li>Online booking requests, schedule and billing</li>
+      </ul>
+      <div class="panel-act">
+        <a href="https://app.vyasaa.com/org-register" class="btn btn-dark">Register your clinic</a>
+        <a href="https://app.vyasaa.com/login?as=clinic" class="btn-text">Sign in</a>
+      </div>
+    </div>
+    <div class="panel tint" id="for-partners">
+      <p class="label">For pharmacies &amp; labs</p>
+      <h3>Join the care network early</h3>
+      <p>Create your profile now so patients and doctors near you can find you when orders go live.</p>
+      <ul class="ticks">
+        <li>Free pharmacy or lab profile on Vyasa</li>
+        <li>Be listed for doctors and patients in your area</li>
+        <li class="later">Receive prescriptions from doctors <em>Coming soon</em></li>
+        <li class="later">Receive lab orders and send reports to patients <em>Coming soon</em></li>
+      </ul>
+      <div class="panel-act">
+        <a href="https://app.vyasaa.com/signup/pharmacy" class="btn btn-dark">Register pharmacy</a>
+        <a href="https://app.vyasaa.com/signup/lab" class="btn btn-line">Register lab</a>
+        <a href="/pharmacy" class="btn-text">Learn more</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-    /* SVG icons */
-    const ICON_HOSPITAL = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>`;
-    const ICON_PIN = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>`;
-    const ICON_CLOCK = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>`;
+<!-- ───────────────────────── TRUST + FAQ ───────────────────────── -->
+<section class="how" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="label">Trust</p>
+      <h2 class="h2" id="faq-h">Questions people ask</h2>
+      <div class="trust-list">
+        <div class="trust-item"><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><div><b>Approved doctors</b><span>Every doctor is reviewed before their profile goes public.</span></div></div>
+        <div class="trust-item"><div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><div><b>Your records stay with your care</b><span>Your prescriptions are shown to you and the clinics that treat you.</span></div></div>
+        <div class="trust-item"><div><i class="rupee" aria-hidden="true">₹</i></div><div><b>Pay the doctor directly</b><span>No middleman fees on your consultation.</span></div></div>
+      </div>
+    </div>
+    <div class="faq">
+      <details open><summary>Do I pay Vyasa to see a doctor?</summary><p>No. Finding and booking a doctor on Vyasa is free. You pay only the doctor's own consultation fee, directly to the doctor. Vyasa takes no commission.</p></details>
+      <details><summary>How do phone and video consultations work?</summary><p>Choose phone or video and describe the problem. Doctors who take remote consultations get your request, and the first to accept gives you a time. For video you get a link to join from your phone; for phone the doctor calls you.</p></details>
+      <details><summary>How do I get my prescription?</summary><p>The prescription your doctor writes appears in your Vyasa account under My records, in the same format the doctor prints. For phone and video consultations it arrives once the doctor confirms your payment.</p></details>
+      <details><summary>Are the doctors verified?</summary><p>Every doctor is approved by the Vyasa team before their profile is shown to the public. Always check the doctor's profile, qualification and registration details before you book.</p></details>
+      <details><summary>I am a doctor. What do I need to start?</summary><p>An email address. Create your account, add your clinic, timings and fee, and you get a booking page and QR code to share. Run your OPD, prescriptions and patient records from your phone or computer.</p></details>
+      <details><summary>When can pharmacies and labs receive orders?</summary><p>Pharmacies and labs can create their profile now. Receiving prescriptions and lab orders from doctors is coming soon, and registered partners will be told first.</p></details>
+    </div>
+  </div>
+</section>
 
-    function buildCard(doc) {
-      const c = avatarColor(doc.name);
-      const avatar = doc.profilePhotoUrl
-        ? `<img src="${doc.profilePhotoUrl}" alt="Dr. ${doc.name}" class="dir-avatar-img" loading="lazy" />`
-        : `<div class="dir-avatar-initials" style="background:${c}1a;border-color:${c}33;color:${c}" aria-hidden="true">${initials(doc.name)}</div>`;
-      return `
-        <a class="dir-card" href="/dr/${doc.profileSlug}" target="_blank" rel="noopener noreferrer" role="listitem" aria-label="Dr. ${doc.name}, ${doc.specialty||'Doctor'}, ${(doc.bookingOpen??doc.acceptingPatients)?'Booking open':'View profile'}">
-          <div class="dir-card-top">
-            ${avatar}
-            <div class="dir-card-info">
-              <div class="dir-card-name-row">
-                <span class="dir-card-name">Dr. ${doc.name}</span>
-                ${(doc.bookingOpen??doc.acceptingPatients) ? '<span class="dir-badge-open">Booking open</span>' : ''}
-              </div>
-              <div class="dir-card-spec">${doc.specialty || 'Medical Professional'}${doc.qualification ? `<span class="dir-card-qual"> · ${doc.qualification}</span>` : ''}</div>
-            </div>
-          </div>
-          ${doc.clinicName ? `<div class="dir-card-row">${ICON_HOSPITAL}<span>${doc.clinicName}</span></div>` : ''}
-          ${(doc.city||doc.state) ? `<div class="dir-card-row">${ICON_PIN}<span>${[doc.city,doc.state].filter(Boolean).join(', ')}</span></div>` : ''}
-          ${doc.timings ? `<div class="dir-card-row">${ICON_CLOCK}<span>${doc.timings}</span></div>` : ''}
-          <div class="dir-card-footer">
-            <div class="dir-card-meta">
-              ${doc.yearsExperience > 0 ? `<span>${doc.yearsExperience}+ yrs</span>` : ''}
-              ${doc.consultationFee ? `<span>₹${doc.consultationFee}</span>` : ''}
-            </div>
-            <span class="dir-card-cta">${(doc.bookingOpen??doc.acceptingPatients) ? 'Book appointment' : 'View profile'} →</span>
-          </div>
-        </a>`;
-    }
+<!-- ───────────────────────── CLOSING BAND ───────────────────────── -->
+<div class="band band-wrap" style="padding-top:84px">
+  <div class="wrap">
+    <div class="band-in">
+      <div>
+        <h2>Need a doctor today?</h2>
+        <p>Ask once. A doctor near you accepts, in clinic, on a call or on video.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a href="https://app.vyasaa.com/patient/ask" class="btn btn-white">Consult now</a>
+        <a href="https://app.vyasaa.com/register" class="btn btn-line">I'm a doctor</a>
+      </div>
+    </div>
+  </div>
+</div>
 
-    function buildSkeleton() {
-      return Array.from({length: 6}, () => `
-        <div class="dir-card dir-skeleton" aria-hidden="true" role="presentation">
-          <div class="dir-card-top">
-            <div class="skel skel-avatar"></div>
-            <div style="flex:1;display:flex;flex-direction:column;gap:8px">
-              <div class="skel skel-line" style="width:65%"></div>
-              <div class="skel skel-line" style="width:45%"></div>
-            </div>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:6px;margin-top:12px">
-            <div class="skel skel-line" style="width:80%"></div>
-            <div class="skel skel-line" style="width:55%"></div>
-          </div>
-        </div>`).join('');
-    }
+</main>
 
-    /* Static geography so location dropdowns are always populated */
-    const IN_STATES = {
-      'Andhra Pradesh': ['Visakhapatnam','Vijayawada','Guntur','Tirupati','Nellore'],
-      'Arunachal Pradesh': ['Itanagar'],
-      'Assam': ['Guwahati','Silchar','Dibrugarh','Jorhat'],
-      'Bihar': ['Patna','Gaya','Muzaffarpur','Bhagalpur','Darbhanga'],
-      'Chhattisgarh': ['Raipur','Bhilai','Bilaspur','Korba'],
-      'Goa': ['Panaji','Margao','Vasco da Gama'],
-      'Gujarat': ['Ahmedabad','Surat','Vadodara','Rajkot','Gandhinagar'],
-      'Haryana': ['Gurugram','Faridabad','Panipat','Ambala','Hisar'],
-      'Himachal Pradesh': ['Shimla','Dharamshala','Mandi','Solan'],
-      'Jharkhand': ['Ranchi','Jamshedpur','Dhanbad','Bokaro'],
-      'Karnataka': ['Bengaluru','Mysuru','Mangaluru','Hubballi','Belagavi'],
-      'Kerala': ['Thiruvananthapuram','Kochi','Kozhikode','Thrissur','Kollam'],
-      'Madhya Pradesh': ['Bhopal','Indore','Jabalpur','Gwalior','Ujjain'],
-      'Maharashtra': ['Mumbai','Pune','Nagpur','Nashik','Aurangabad','Thane'],
-      'Manipur': ['Imphal'],
-      'Meghalaya': ['Shillong'],
-      'Mizoram': ['Aizawl'],
-      'Nagaland': ['Kohima','Dimapur'],
-      'Odisha': ['Bhubaneswar','Cuttack','Rourkela','Sambalpur'],
-      'Punjab': ['Ludhiana','Amritsar','Jalandhar','Patiala','Mohali'],
-      'Rajasthan': ['Jaipur','Jodhpur','Udaipur','Kota','Ajmer','Bikaner'],
-      'Sikkim': ['Gangtok'],
-      'Tamil Nadu': ['Chennai','Coimbatore','Madurai','Tiruchirappalli','Salem','Vellore'],
-      'Telangana': ['Hyderabad','Warangal','Nizamabad','Karimnagar'],
-      'Tripura': ['Agartala'],
-      'Uttar Pradesh': ['Lucknow','Kanpur','Varanasi','Agra','Prayagraj','Noida','Ghaziabad','Meerut','Gorakhpur'],
-      'Uttarakhand': ['Dehradun','Haridwar','Rishikesh','Haldwani'],
-      'West Bengal': ['Kolkata','Howrah','Durgapur','Siliguri','Asansol','Bardhaman'],
-      'Andaman & Nicobar Islands': ['Port Blair'],
-      'Chandigarh': ['Chandigarh'],
-      'Dadra & Nagar Haveli and Daman & Diu': ['Daman','Silvassa'],
-      'Delhi': ['New Delhi','Dwarka','Rohini','Saket','Karol Bagh'],
-      'Jammu & Kashmir': ['Srinagar','Jammu'],
-      'Ladakh': ['Leh','Kargil'],
-      'Lakshadweep': ['Kavaratti'],
-      'Puducherry': ['Puducherry'],
-    };
+<!-- ───────────────────────── FOOTER ───────────────────────── -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="/" class="brand" aria-label="Vyasa home"><img src="logo.svg" alt="" width="34" height="34" />VYASA</a>
+        <p>Connected care for patients, doctors, clinics, pharmacies and labs.</p>
+      </div>
+      <div>
+        <h4>Patients</h4>
+        <nav aria-label="Patients">
+          <a href="/doctors">Find a doctor</a>
+          <a href="https://app.vyasaa.com/patient/ask">Consult now</a>
+          <a href="https://app.vyasaa.com/signup/patient">Create account</a>
+          <a href="/resources">Health resources</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Care teams</h4>
+        <nav aria-label="Care teams">
+          <a href="https://app.vyasaa.com/register">For doctors</a>
+          <a href="https://app.vyasaa.com/org-register">For clinics</a>
+          <a href="/pharmacy">For pharmacies</a>
+          <a href="/labs">For labs</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Vyasa</h4>
+        <nav aria-label="Vyasa platforms">
+          <a href="https://app.vyasaa.com/login">Sign in</a>
+          <a href="https://health.vyasaa.com">Vyasa Health</a>
+          <a href="https://research.vyasaa.com">Vyasa Research</a>
+          <a href="https://health.vyasaa.com/team">Team</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Help &amp; legal</h4>
+        <nav aria-label="Help and legal">
+          <a href="https://health.vyasaa.com/contact">Contact</a>
+          <a href="/privacy">Privacy policy</a>
+          <a href="https://health.vyasaa.com/cookies">Cookie policy</a>
+        </nav>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr">2026</span> Vyasa Integrated Healthcare. All rights reserved.</span>
+      <span>Vyasa does not replace emergency care. In an emergency, call 112.</span>
+    </div>
+  </div>
+</footer>
 
-    async function load() {
-      const grid = document.getElementById('dir-grid');
-      grid.innerHTML = buildSkeleton();
+<script>
+(function () {
+  'use strict';
+  var API = ['localhost', '127.0.0.1'].indexOf(location.hostname) >= 0 ? '/vyasa-api' : 'https://vyasa-os-backend.onrender.com';
+  var APP = 'https://app.vyasaa.com';
+  document.getElementById('yr').textContent = String(new Date().getFullYear());
 
-      const state = document.getElementById('dir-state').value;
-      const city  = document.getElementById('dir-city').value;
-      const spec  = document.getElementById('dir-specialty').value;
-      const q     = document.getElementById('dir-search').value.trim();
-
-      const params = new URLSearchParams({limit:'24'});
-      if (state) params.set('state', state);
-      if (city)  params.set('city', city);
-      if (spec)  params.set('specialty', spec);
-      if (q)     params.set('search', q);
-
-      try {
-        const res = await fetch(`${API}/public/doctors?${params}`);
-        if (!res.ok) throw new Error('Network error');
-        const data = await res.json();
-
-        /* Repopulate filter dropdowns */
-        function repopulate(id, values, current, label) {
-          const el = document.getElementById(id);
-          el.innerHTML = `<option value="">${label}</option>` +
-            values.map(v => `<option value="${v}"${v === current ? ' selected' : ''}>${v}</option>`).join('');
-        }
-        /* States: full static list merged with any states doctors registered with */
-        const allStates = [...new Set([...Object.keys(IN_STATES), ...data.filters.states])].sort();
-        /* Cities: depend on selected state — static cities of that state + API cities */
-        const staticCities = state ? (IN_STATES[state] ?? []) : Object.values(IN_STATES).flat();
-        const allCities = [...new Set([...staticCities, ...data.filters.cities])].sort();
-        const allSpecs = [...new Set(['Cardiologist','Dermatologist','Pediatrician','Orthopedic','Gynecologist','General Medicine','Family Medicine','ENT','Ophthalmologist','Psychiatrist','Neurologist','Dentist', ...data.filters.specialties])].sort();
-        repopulate('dir-state', allStates, state, 'All States');
-        repopulate('dir-city',  allCities, city,  'All Cities');
-        repopulate('dir-specialty', allSpecs, spec, 'All Specialties');
-
-        document.getElementById('dir-count').textContent =
-          `${data.total} doctor${data.total !== 1 ? 's' : ''} on platform`;
-
-        const clearBtn = document.getElementById('dir-clear');
-        clearBtn.style.display = (state || city || spec || q) ? 'inline-flex' : 'none';
-
-        if (!data.doctors.length) {
-          const hasLocation = city || state;
-          const locationLabel = city || state || 'your area';
-          grid.innerHTML = hasLocation ? `
-            <div class="dir-empty" role="status">
-              <div class="dir-empty-icon" aria-hidden="true">
-                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
-              <p class="dir-empty-title">Coming soon to ${locationLabel}!</p>
-              <p class="dir-empty-sub">We are expanding into more communities. Join Vyasa as a doctor in <strong>${locationLabel}</strong> and help local patients find your practice.</p>
-              <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px">
-                <a href="${PORTAL}/login" target="_blank" rel="noopener noreferrer" class="btn btn-teal">
-                  Join as a Doctor for Free →
-                </a>
-                <button onclick="document.getElementById('dir-state').value='';document.getElementById('dir-city').value='';document.getElementById('dir-clear').style.display='none'; load();" class="btn" style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.15);color:rgba(255,255,255,0.7)">
-                  Browse All Cities
-                </button>
-              </div>
-            </div>` : `
-            <div class="dir-empty" role="status">
-              <div class="dir-empty-icon" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-              </div>
-              <p class="dir-empty-title">No doctors found</p>
-              <p class="dir-empty-sub">Try clearing filters or broadening your search.</p>
-              <a href="${PORTAL}/login" target="_blank" rel="noopener noreferrer" class="btn btn-teal" style="margin-top:20px">
-                Are you a doctor? Join free →
-              </a>
-            </div>`;
-        } else {
-          grid.innerHTML = data.doctors.map(buildCard).join('');
-        }
-      } catch {
-        grid.innerHTML = `
-          <div class="dir-empty" role="alert">
-            <div class="dir-empty-icon" aria-hidden="true">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-            </div>
-            <p class="dir-empty-sub" style="margin-bottom:14px">Could not connect to the server. Please try again.</p>
-            <button onclick="load()" class="btn btn-teal">Retry</button>
-          </div>`;
-      }
-    }
-
-    function debounceLoad() {
-      clearTimeout(debounceTimer);
-      debounceTimer = setTimeout(load, 350);
-    }
-
-    /* Scroll-reveal animation */
-    document.addEventListener('DOMContentLoaded', function() {
-      const obs = new IntersectionObserver(entries => {
-        entries.forEach(e => {
-          if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
-        });
-      }, { threshold: 0.15 });
-      document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+  // Close the "More" / mobile menus after a choice or an outside click.
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.more[open], details.burger[open]').forEach(function (d) {
+      if (!d.contains(e.target) || e.target.closest('a')) d.removeAttribute('open');
     });
+  });
 
-    document.addEventListener('DOMContentLoaded', function() {
-      /* The full searchable directory lives in Health OS. This landing page
-         intentionally shows the lighter, live featured-doctor experience. */
-      if (!document.getElementById('dir-grid')) return;
-      load();
+  // Some doctors typed "Dr." into their name; show it once.
+  function drName(n) { return 'Dr. ' + String(n || '').replace(/^\s*(dr\.?\s*)+/i, '').trim(); }
+  function initials(n) { return String(n || '').replace(/^\s*(dr\.?\s*)+/i, '').split(/\s+/).filter(Boolean).map(function (w) { return w[0]; }).join('').slice(0, 2).toUpperCase(); }
+  function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
+  function safeImg(u) { return typeof u === 'string' && (/^https:\/\//i.test(u) || /^data:image\/(png|jpe?g|webp|gif);base64,/i.test(u)) ? u : ''; }
+  function uniqTrim(list) {
+    var seen = {}, out = [];
+    (list || []).forEach(function (v) { var t = String(v || '').trim(); var k = t.toLowerCase(); if (t && !seen[k]) { seen[k] = 1; out.push(t); } });
+    return out.sort(function (a, b) { return a.localeCompare(b); });
+  }
 
-      document.getElementById('dir-search').addEventListener('input', debounceLoad);
-      document.getElementById('dir-state').addEventListener('change', function() {
-        document.getElementById('dir-city').value = '';
-        load();
-      });
-      ['dir-city', 'dir-specialty'].forEach(id =>
-        document.getElementById(id).addEventListener('change', load)
-      );
-      document.getElementById('dir-clear').addEventListener('click', function() {
-        document.getElementById('dir-search').value = '';
-        document.getElementById('dir-state').value = '';
-        document.getElementById('dir-city').value = '';
-        document.getElementById('dir-specialty').value = '';
-        load();
-      });
-
-      /* Quick specialty chips */
-      document.querySelectorAll('.dir-quick-chip').forEach(chip => {
-        chip.addEventListener('click', function() {
-          const spec = this.dataset.specialty;
-          document.getElementById('dir-specialty').value = spec;
-          document.querySelectorAll('.dir-quick-chip').forEach(c => c.classList.remove('active'));
-          this.classList.add('active');
-          load();
-        });
-      });
-
-      /* Featured carousel specialty chips */
-      document.querySelectorAll('.specialty-chip').forEach(chip => {
-        chip.addEventListener('click', function(e) {
-          e.preventDefault();
-          const spec = this.dataset.specialty;
-          window.location.href = `/doctors?specialty=${encodeURIComponent(spec)}`;
-        });
-      });
+  // Doctor cards, built with DOM methods so names and clinic text are never treated as HTML.
+  var strip = document.getElementById('docs');
+  function render(doctors) {
+    strip.textContent = '';
+    doctors.forEach(function (d) {
+      var a = el('a', 'doc'); a.setAttribute('role', 'listitem');
+      a.href = APP + '/dr/' + encodeURIComponent(d.profileSlug || '');
+      var ph = el('div', 'doc-ph'); var src = safeImg(d.profilePhotoUrl);
+      if (src) { var img = el('img'); img.src = src; img.alt = ''; img.loading = 'lazy'; ph.appendChild(img); } else { ph.textContent = initials(d.name); }
+      var b = el('div', 'doc-b');
+      b.appendChild(el('div', 'doc-n', drName(d.name)));
+      b.appendChild(el('div', 'doc-s', d.specialty || 'Doctor'));
+      var where = [d.clinicName, [d.city, d.state].filter(Boolean).map(function (s) { return String(s).trim(); }).join(', ')].filter(Boolean).join(' · ');
+      if (where) b.appendChild(el('div', 'doc-m', where));
+      if (d.yearsExperience) b.appendChild(el('div', 'doc-m', d.yearsExperience + '+ years experience'));
+      if (d.bookingOpen || d.acceptingPatients) b.appendChild(el('div', 'doc-open', '● Accepting patients'));
+      a.appendChild(ph); a.appendChild(b); strip.appendChild(a);
     });
+    var all = el('a', 'doc all', 'See all doctors →'); all.href = '/doctors'; all.setAttribute('role', 'listitem');
+    strip.appendChild(all);
+    strip.setAttribute('aria-busy', 'false');
+  }
 
-    /* Featured doctors carousel */
-    (async function() {
-      const API_BASE = ['localhost', '127.0.0.1'].includes(window.location.hostname)
-        ? '/vyasa-api'
-        : 'https://vyasa-os-backend.onrender.com';
-      const carousel = document.getElementById('featured-carousel');
-      const prevBtn = document.getElementById('carousel-prev');
-      const nextBtn = document.getElementById('carousel-next');
+  var KEY = 'vyasa_home_doctors_v2', TTL = 3600e3;
+  try { var c = JSON.parse(localStorage.getItem(KEY) || 'null'); if (c && Date.now() - c.ts < TTL && c.data.length) render(c.data); } catch (e) {}
 
-      const CAROUSEL_CACHE_KEY = 'vyasa_featured_v1';
-      const CAROUSEL_TTL       = 60 * 60 * 1000; // 1 hour
+  function getJSON(path) { return fetch(API + path).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function loadDoctors(attempt) {
+    getJSON('/public/doctors/featured')
+      .catch(function () { return getJSON('/public/doctors?limit=8'); })
+      .then(function (data) {
+        var list = (data.doctors || data || []).slice(0, 8);
+        if (!list.length) throw new Error('empty');
+        try { localStorage.setItem(KEY, JSON.stringify({ ts: Date.now(), data: list })); } catch (e) {}
+        render(list);
+      })
+      .catch(function () {
+        // The server may be waking up; try again a couple of times.
+        if (attempt < 2) return setTimeout(function () { loadDoctors(attempt + 1); }, 8000);
+        if (strip.querySelector('.doc')) return;
+        strip.textContent = '';
+        var a = el('a', 'doc all', 'Browse all doctors →'); a.href = '/doctors'; strip.appendChild(a);
+        strip.setAttribute('aria-busy', 'false');
+      });
+  }
+  loadDoctors(0);
 
-      function getCachedDoctors() {
-        try {
-          const raw = localStorage.getItem(CAROUSEL_CACHE_KEY);
-          if (!raw) return null;
-          const { data, ts } = JSON.parse(raw);
-          return Date.now() - ts < CAROUSEL_TTL ? data : null;
-        } catch { return null; }
-      }
-
-      function saveCachedDoctors(doctors) {
-        try { localStorage.setItem(CAROUSEL_CACHE_KEY, JSON.stringify({ data: doctors, ts: Date.now() })); } catch {}
-      }
-
-      function renderCarousel(doctors) {
-        carousel.innerHTML = '';
-        doctors.forEach((doc, i) => {
-          /* Entire card is a link — wrap in <a> so clicking anywhere opens profile */
-          const card = document.createElement('a');
-          card.href = `https://app.vyasaa.com/dr/${doc.profileSlug}`;
-          card.target = '_blank';
-          card.rel = 'noopener noreferrer';
-          card.setAttribute('role', 'listitem');
-          card.className = 'featured-doctor-card' + (doc.isFeatured ? ' is-featured-card' : '');
-          /* Stagger each card's animation by 80 ms */
-          card.style.animationDelay = `${i * 80}ms`;
-
-          const avatar = doc.profilePhotoUrl
-            ? `<img src="${doc.profilePhotoUrl}" alt="Dr. ${doc.name}" />`
-            : `<div class="featured-doctor-initials">${doc.name.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase()}</div>`;
-
-          const bookingBadge = doc.bookingOpen
-            ? '<span class="featured-doctor-badge">● Booking open</span>'
-            : '';
-
-          const featuredPin = doc.isFeatured
-            ? '<span class="featured-doctor-pin">★ Featured</span>'
-            : '';
-
-          card.innerHTML = `
-            <div class="featured-doctor-avatar">
-              ${avatar}
-            </div>
-            <div class="featured-doctor-info">
-              <div class="featured-doctor-name-row">
-                <div class="featured-doctor-name">Dr. ${doc.name}</div>
-                ${featuredPin}
-              </div>
-              <div class="featured-doctor-specialty">${doc.specialty || 'Medical Professional'}</div>
-              ${doc.clinicName ? `<div class="featured-doctor-clinic">🏥 ${doc.clinicName}</div>` : ''}
-              ${doc.city ? `<div class="featured-doctor-location">📍 ${[doc.city, doc.state].filter(Boolean).join(', ')}</div>` : ''}
-              <div class="featured-doctor-meta">
-                ${doc.yearsExperience ? `<span class="featured-doctor-years">${doc.yearsExperience}+ yrs</span>` : ''}
-                ${bookingBadge}
-              </div>
-            </div>
-            <div class="featured-doctor-link">
-              View Profile
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </div>
-          `;
-          carousel.appendChild(card);
-        });
-
-        const viewAllCard = document.createElement('a');
-        viewAllCard.href = '/doctors';
-        viewAllCard.setAttribute('role', 'listitem');
-        viewAllCard.className = 'featured-doctor-card featured-doctor-view-all';
-        viewAllCard.innerHTML = `
-          <div class="featured-doctor-avatar featured-view-all-avatar">
-            <span class="featured-view-all-icon" aria-hidden="true">→</span>
-          </div>
-          <div class="featured-doctor-info">
-            <div class="featured-doctor-name">View all doctors</div>
-            <div class="featured-doctor-specialty">Complete directory</div>
-            <div class="featured-doctor-location">All specialties and locations</div>
-          </div>
-          <div class="featured-doctor-link">
-            Browse profiles
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-          </div>
-        `;
-        carousel.appendChild(viewAllCard);
-      }
-
-      async function loadFeaturedDoctors() {
-        /* Show cached data immediately — backend may be cold-starting */
-        const cached = getCachedDoctors();
-        if (cached && cached.length > 0) {
-          renderCarousel(cached);
-        }
-
-        /* Fetch fresh data in background; replace cache when ready */
-        for (let attempt = 0; attempt < 3; attempt++) {
-          try {
-            if (attempt > 0) await new Promise(r => setTimeout(r, 8000));
-            let res = await fetch(`${API_BASE}/public/doctors/featured`);
-            if (!res.ok) res = await fetch(`${API_BASE}/public/doctors?limit=5`);
-            if (!res.ok) throw new Error('not ok');
-            const data = await res.json();
-            const doctors = (data.doctors || data || []).slice(0, 5);
-            if (doctors.length > 0) {
-              saveCachedDoctors(doctors);
-              renderCarousel(doctors);
-              return;
-            }
-          } catch (e) {
-            console.warn('Carousel attempt', attempt + 1, 'failed:', e);
-          }
-        }
-
-        /* All retries exhausted — only show error if nothing cached */
-        if (!cached || cached.length === 0) {
-          carousel.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 40px; color: #94a3b8;">Unable to load doctors. <a href="/doctors" style="color: #0d9488; text-decoration: none; font-weight: 700;">Browse all →</a></div>';
-        }
-      }
-
-      loadFeaturedDoctors();
-
-      // Carousel navigation
-      function scroll(direction) {
-        const scrollAmount = 300;
-        carousel.scrollBy({
-          left: direction === 'next' ? scrollAmount : -scrollAmount,
-          behavior: 'smooth'
-        });
-      }
-
-      prevBtn.addEventListener('click', () => scroll('prev'));
-      nextBtn.addEventListener('click', () => scroll('next'));
-
-      // Hide/show nav buttons based on scroll position
-      function updateNavButtons() {
-        const { scrollLeft, scrollWidth, clientWidth } = carousel;
-        prevBtn.style.opacity = scrollLeft > 0 ? '1' : '0.4';
-        nextBtn.style.opacity = scrollLeft < scrollWidth - clientWidth - 10 ? '1' : '0.4';
-      }
-
-      carousel.addEventListener('scroll', updateNavButtons);
-      window.addEventListener('resize', updateNavButtons);
-      updateNavButtons();
-    })();
-  })();
-  </script>
-
-  <!-- ── Motion system ───────────────────────────────────────────────────── -->
-  <script>
-  (function() {
-    /* Counter ease-out animation */
-    function animateCounter(el, target, duration) {
-      const start = performance.now();
-      (function tick(now) {
-        const p = Math.min((now - start) / duration, 1);
-        const ease = 1 - Math.pow(1 - p, 3);
-        el.textContent = Math.round(target * ease);
-        if (p < 1) requestAnimationFrame(tick);
-      })(start);
+  // Live count, specialities and cities for the search box.
+  getJSON('/public/doctors?limit=1').then(function (d) {
+    if (d.total > 0) document.getElementById('live-count').textContent = d.total + ' verified doctors on Vyasa';
+    var f = d.filters || {};
+    var specs = uniqTrim(f.specialties).filter(function (s) { return s.length > 3 && s.length <= 40; });
+    if (specs.length) {
+      var sel = document.getElementById('f-spec'), keep = sel.value;
+      sel.length = 1;
+      specs.forEach(function (s) { sel.appendChild(new Option(s, s)); });
+      sel.value = keep;
     }
+    var dl = document.getElementById('f-cities');
+    uniqTrim(f.cities).forEach(function (c) { var o = document.createElement('option'); o.value = c; dl.appendChild(o); });
+  }).catch(function () {});
 
-    /* Extend reveal observer to also handle directional variants */
-    const revealObs = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        e.target.classList.add('visible');
-        revealObs.unobserve(e.target);
-      });
-    }, { threshold: 0.12 });
-
-    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => revealObs.observe(el));
-
-    /* Action section: animate bars + counters when visible */
-    const actionObs = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        e.target.classList.add('action-in-view');
-        /* Bar chart grow */
-        e.target.querySelectorAll('.ph-bar').forEach((bar, i) => {
-          bar.style.animationDelay = `${i * 70 + 200}ms`;
-          bar.classList.add('bar-play');
-        });
-        /* Number count-up */
-        e.target.querySelectorAll('[data-count]').forEach((el, i) => {
-          const target = parseInt(el.dataset.count, 10);
-          setTimeout(() => animateCounter(el, target, 1000), i * 120 + 400);
-        });
-        actionObs.unobserve(e.target);
-      });
-    }, { threshold: 0.25 });
-
-    document.querySelectorAll('.action-section').forEach(el => actionObs.observe(el));
-
-    /* Featured doctor cards: stagger fade-up after carousel loads */
-    const carouselObs = new MutationObserver(mutations => {
-      mutations.forEach(m => {
-        m.addedNodes.forEach((node, i) => {
-          if (node.nodeType !== 1) return;
-          node.style.opacity = '0';
-          node.style.transform = 'translateY(18px)';
-          setTimeout(() => {
-            node.style.transition = 'opacity 0.45s ease, transform 0.45s cubic-bezier(0.22,1,0.36,1)';
-            node.style.opacity = '1';
-            node.style.transform = 'none';
-          }, i * 90 + 80);
-        });
-      });
-    });
-    const carousel = document.getElementById('featured-carousel');
-    if (carousel) carouselObs.observe(carousel, { childList: true });
-
-    /* Stagger reveal for portal chips */
-    const chipObs = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        e.target.querySelectorAll('.portal-chip').forEach((chip, i) => {
-          chip.style.opacity = '0';
-          chip.style.transform = 'translateY(12px)';
-          setTimeout(() => {
-            chip.style.transition = 'opacity 0.4s ease, transform 0.4s cubic-bezier(0.22,1,0.36,1)';
-            chip.style.opacity = '1';
-            chip.style.transform = 'none';
-          }, i * 80 + 300);
-        });
-        chipObs.unobserve(e.target);
-      });
-    }, { threshold: 0.3 });
-    document.querySelectorAll('.portal-chips').forEach(el => chipObs.observe(el));
-
-    /* Ambient teal scan-line on browser frames when visible */
-    const frameObs = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        e.target.classList.add('frame-glow');
-        frameObs.unobserve(e.target);
-      });
-    }, { threshold: 0.4 });
-    document.querySelectorAll('.browser-frame').forEach(el => frameObs.observe(el));
-
-  })();
-  </script>
-
+  // Don't send empty fields to the directory.
+  document.querySelector('.finder').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var q = new URLSearchParams();
+    var s = document.getElementById('f-spec').value, c = document.getElementById('f-city').value.trim();
+    if (s) q.set('specialty', s); if (c) q.set('city', c);
+    location.href = '/doctors' + (q.toString() ? '?' + q.toString() : '');
+  });
+})();
+</script>
 </body>
 </html>

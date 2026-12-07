@@ -526,8 +526,8 @@
   });
 
   // Some doctors typed "Dr." into their name; show it once.
-  function drName(n) { return 'Dr. ' + String(n || '').replace(/^\s*(dr\.?\s*)+/i, '').trim(); }
-  function initials(n) { return String(n || '').replace(/^\s*(dr\.?\s*)+/i, '').split(/\s+/).filter(Boolean).map(function (w) { return w[0]; }).join('').slice(0, 2).toUpperCase(); }
+  function drName(n) { return 'Dr. ' + String(n || '').replace(/^\s*(dr(\.\s*|\s+))+/i, '').trim(); }
+  function initials(n) { return String(n || '').replace(/^\s*(dr(\.\s*|\s+))+/i, '').split(/\s+/).filter(Boolean).map(function (w) { return w[0]; }).join('').slice(0, 2).toUpperCase(); }
   function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
   function safeImg(u) { return typeof u === 'string' && (/^https:\/\//i.test(u) || /^data:image\/(png|jpe?g|webp|gif);base64,/i.test(u)) ? u : ''; }
   function uniqTrim(list) {

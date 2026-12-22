@@ -84,12 +84,15 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Fonts load without holding up the first paint; text shows in the system font for a moment. -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
   <link rel="icon" href="/logo.svg" type="image/svg+xml" />
   <link rel="icon" href="/logo.png" type="image/png" sizes="192x192" />
   <link rel="apple-touch-icon" href="/logo.png" />
   <link rel="preconnect" href="https://vyasa-os-backend.onrender.com" />
-  <link rel="stylesheet" href="home.css?v=20261207" />
+  <link rel="stylesheet" href="home.css?v=20261222" />
 
   <!-- Google AdSense — site verification (ca-pub-1178392647946498) -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1178392647946498" crossorigin="anonymous"></script>
@@ -317,7 +320,7 @@
       </div>
       <a href="/doctors" class="btn btn-line btn-sm">See all doctors →</a>
     </div>
-    <div class="docs-strip" id="docs" role="list" aria-label="Doctors" aria-busy="true">
+    <div class="docs-strip" id="docs" role="group" aria-label="Doctors" aria-busy="true">
       <div class="doc-skel"></div><div class="doc-skel"></div><div class="doc-skel"></div><div class="doc-skel"></div>
     </div>
     <div class="chips" aria-label="Browse by speciality">
@@ -414,7 +417,7 @@
       <div class="panel-act">
         <a href="https://app.vyasaa.com/signup/pharmacy" class="btn btn-dark">Register pharmacy</a>
         <a href="https://app.vyasaa.com/signup/lab" class="btn btn-line">Register lab</a>
-        <a href="/pharmacy" class="btn-text">Learn more</a>
+        <a href="/pharmacy" class="btn-text" aria-label="Learn more about Vyasa for pharmacies and labs">Learn more</a>
       </div>
     </div>
   </div>
@@ -470,7 +473,7 @@
         <p>Connected care for patients, doctors, clinics, pharmacies and labs.</p>
       </div>
       <div>
-        <h4>Patients</h4>
+        <h3>Patients</h3>
         <nav aria-label="Patients">
           <a href="/doctors">Find a doctor</a>
           <a href="https://app.vyasaa.com/patient/ask">Consult now</a>
@@ -479,7 +482,7 @@
         </nav>
       </div>
       <div>
-        <h4>Care teams</h4>
+        <h3>Care teams</h3>
         <nav aria-label="Care teams">
           <a href="https://app.vyasaa.com/register">For doctors</a>
           <a href="https://app.vyasaa.com/org-register">For clinics</a>
@@ -488,7 +491,7 @@
         </nav>
       </div>
       <div>
-        <h4>Vyasa</h4>
+        <h3>Vyasa</h3>
         <nav aria-label="Vyasa platforms">
           <a href="https://app.vyasaa.com/login">Sign in</a>
           <a href="https://health.vyasaa.com">Vyasa Health</a>
@@ -497,7 +500,7 @@
         </nav>
       </div>
       <div>
-        <h4>Help &amp; legal</h4>
+        <h3>Help &amp; legal</h3>
         <nav aria-label="Help and legal">
           <a href="https://health.vyasaa.com/contact">Contact</a>
           <a href="/privacy">Privacy policy</a>
@@ -542,10 +545,10 @@
   function render(doctors) {
     strip.textContent = '';
     doctors.forEach(function (d) {
-      var a = el('a', 'doc'); a.setAttribute('role', 'listitem');
+      var a = el('a', 'doc');
       a.href = APP + '/dr/' + encodeURIComponent(d.profileSlug || '');
       var ph = el('div', 'doc-ph'); var src = safeImg(d.profilePhotoUrl);
-      if (src) { var img = el('img'); img.src = src; img.alt = ''; img.loading = 'lazy'; ph.appendChild(img); } else { ph.textContent = initials(d.name); }
+      if (src) { var img = el('img'); img.src = src; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 320; img.height = 240; ph.appendChild(img); } else { ph.textContent = initials(d.name); }
       var b = el('div', 'doc-b');
       b.appendChild(el('div', 'doc-n', drName(d.name)));
       b.appendChild(el('div', 'doc-s', d.specialty || 'Doctor'));
@@ -555,7 +558,7 @@
       if (d.bookingOpen || d.acceptingPatients) b.appendChild(el('div', 'doc-open', '● Accepting patients'));
       a.appendChild(ph); a.appendChild(b); strip.appendChild(a);
     });
-    var all = el('a', 'doc all', 'See all doctors →'); all.href = '/doctors'; all.setAttribute('role', 'listitem');
+    var all = el('a', 'doc all', 'See all doctors →'); all.href = '/doctors';
     strip.appendChild(all);
     strip.setAttribute('aria-busy', 'false');
   }

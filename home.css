@@ -232,7 +232,7 @@ section { padding: 84px 0; }
 .foot-grid { display: grid; grid-template-columns: 1.4fr repeat(4, 1fr); gap: 28px; }
 .foot .brand { color: #fff; }
 .foot p { margin-top: 12px; max-width: 280px; }
-.foot h4 { color: #fff; font: 700 13px var(--body); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 12px; }
+.foot h3 { color: #fff; font: 700 13px var(--body); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 12px; }
 .foot nav { display: grid; gap: 8px; }
 .foot nav a { text-decoration: none; }
 .foot nav a:hover { color: #fff; }

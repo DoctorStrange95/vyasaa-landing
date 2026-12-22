@@ -22,6 +22,46 @@
   ],
   "rewrites": [
     {
+      "source": "/find",
+      "destination": "/api/pages?path=/find"
+    },
+    {
+      "source": "/why-vyasa",
+      "destination": "/api/pages?path=/why-vyasa"
+    },
+    {
+      "source": "/team",
+      "destination": "/api/pages?path=/team"
+    },
+    {
+      "source": "/consult-online",
+      "destination": "/api/pages?path=/consult-online"
+    },
+    {
+      "source": "/sitemap-places.xml",
+      "destination": "/api/pages?path=/sitemap-places.xml"
+    },
+    {
+      "source": "/doctors-in/:city",
+      "destination": "/api/pages?path=/doctors-in/:city"
+    },
+    {
+      "source": "/doctors-in/:city/:specialty",
+      "destination": "/api/pages?path=/doctors-in/:city/:specialty"
+    },
+    {
+      "source": "/specialists/:specialty",
+      "destination": "/api/pages?path=/specialists/:specialty"
+    },
+    {
+      "source": "/pharmacies-in/:city",
+      "destination": "/api/pages?path=/pharmacies-in/:city"
+    },
+    {
+      "source": "/labs-in/:city",
+      "destination": "/api/pages?path=/labs-in/:city"
+    },
+    {
       "source": "/dr/:slug*",
       "destination": "https://vyasa-health-os.pages.dev/dr/:slug*"
     },
@@ -29,5 +69,11 @@
       "source": "/assets/:path*",
       "destination": "https://vyasa-health-os.pages.dev/assets/:path*"
     }
-  ]
+  ],
+  "functions": {
+    "api/pages.js": {
+      "maxDuration": 60,
+      "includeFiles": "index.html"
+    }
+  }
 }

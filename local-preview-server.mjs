@@ -9,6 +9,7 @@ import { createReadStream, existsSync, statSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
 
 const root = fileURLToPath(new URL('.', import.meta.url));
 const port = Number(process.env.PORT || 4174);
@@ -16,7 +17,7 @@ const apiOrigin = 'https://vyasa-os-backend.onrender.com';
 const mimeTypes = {
   '.css': 'text/css; charset=utf-8', '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8',
-  '.png': 'image/png', '.svg': 'image/svg+xml', '.xml': 'application/xml; charset=utf-8',
+  '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.xml': 'application/xml; charset=utf-8',
 };
 
 createServer(async (req, res) => {
@@ -36,6 +37,21 @@ createServer(async (req, res) => {
     } catch {
       res.writeHead(502, { 'content-type': 'application/json; charset=utf-8' });
       res.end(JSON.stringify({ error: 'The public doctor directory is temporarily unavailable.' }));
+    }
+    return;
+  }
+
+  // Pages built from the live directory (api/_render.js), as on Vercel.
+  if (/^\/(find|why-vyasa|team|consult-online|sitemap-places\.xml)$|^\/(doctors-in|specialists|pharmacies-in|labs-in)\//.test(url.pathname)) {
+    try {
+      const { render } = createRequire(import.meta.url)('./api/_render.js');
+      const out = await render(url.pathname);
+      if (out.location) { res.writeHead(out.status, { location: out.location }); res.end(); return; }
+      res.writeHead(out.status, { 'content-type': out.type });
+      res.end(out.body);
+    } catch (e) {
+      res.writeHead(503, { 'content-type': 'text/plain; charset=utf-8' });
+      res.end('Directory unavailable: ' + e.message);
     }
     return;
   }

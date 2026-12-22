@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.vyasaa.com/sitemap.xml
+Sitemap: https://www.vyasaa.com/sitemap-places.xml

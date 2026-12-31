@@ -148,7 +148,10 @@ section { padding: 84px 0; }
 .doc { scroll-snap-align: start; display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; text-decoration: none; transition: box-shadow .15s, transform .15s; }
 .doc:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
 .doc-ph { aspect-ratio: 4/3; background: var(--bg-tint); display: grid; place-items: center; font: 800 34px var(--head); color: var(--teal-dark); overflow: hidden; }
-.doc-ph img { width: 100%; height: 100%; object-fit: cover; }
+.doc-ph { position: relative; }
+.doc-ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+/* A very tall picture (a phone screenshot with black bands) is centred on the face instead. */
+.doc-ph img.tall { object-position: 50% 38%; }
 .doc-b { padding: 14px 16px 16px; display: grid; gap: 3px; }
 .doc-n { font: 700 16px var(--head); color: var(--navy); }
 .doc-s { font-size: 13.5px; color: var(--teal-dark); font-weight: 600; }
@@ -238,10 +241,51 @@ section { padding: 84px 0; }
 .foot nav a:hover { color: #fff; }
 .foot-bottom { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.08); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; }
 
+/* Patient-first homepage: problem box, common problems, ways to consult, care teams */
+.ask { margin-top: 28px; background: #fff; border: 1.5px solid #99e0d4; border-radius: 16px; box-shadow: var(--shadow); padding: 7px; display: flex; gap: 8px; max-width: 620px; }
+.ask-in { flex: 1; display: flex; align-items: center; gap: 10px; padding: 0 12px; border-radius: 11px; color: var(--teal-dark); min-width: 0; }
+.ask-in input { flex: 1; min-width: 0; border: 0; background: transparent; font: 500 16px var(--body); color: var(--ink); padding: 12px 0; outline: none; }
+.ask-in input::placeholder { color: #94a3b8; }
+.ask .btn { padding: 14px 22px; }
+.ask-modes { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+.ask-modes a { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 600; text-decoration: none; color: var(--ink-2); background: #fff; border: 1px solid var(--line); padding: 8px 13px; border-radius: 999px; }
+.ask-modes a:hover { border-color: var(--teal); color: var(--teal-dark); }
+.probs-sec { padding-top: 72px; }
+.probs { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+.prob { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 14px; text-decoration: none; transition: border-color .15s, box-shadow .15s, transform .15s; }
+.prob:hover { border-color: #99e0d4; box-shadow: var(--shadow); transform: translateY(-2px); }
+.prob i { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--c); color: var(--i); margin-bottom: 8px; }
+.prob svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.prob b { font: 700 15px/1.3 var(--head); color: var(--navy); }
+.prob span { font-size: 12.5px; font-weight: 600; color: var(--teal-dark); margin-top: auto; padding-top: 4px; }
+.prob-else { border-style: dashed; border-color: #99e0d4; background: var(--bg-soft); }
+.prob-else i { border: 1.5px dashed #99e0d4; }
+.ways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+.way { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 24px; text-decoration: none; transition: border-color .15s, box-shadow .15s; }
+.way:hover { border-color: #99e0d4; box-shadow: var(--shadow); }
+.way i { font-style: normal; font-size: 28px; line-height: 1; }
+.way h3 { font-size: 19px; color: var(--navy); margin: 14px 0 6px; }
+.way p { font-size: 14.5px; color: var(--ink-2); flex: 1; margin-bottom: 18px; }
+.way .btn { align-self: flex-start; }
+.ways-more { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 14px; color: var(--muted); }
+.ways-more .sep { margin: 0 4px; }
+.teams { background: var(--bg-soft); border-top: 1px solid var(--line); }
+.teams .h2 { font-size: clamp(24px, 2.6vw, 30px); }
+.teams-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.team-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 20px; scroll-margin-top: 90px; }
+.team-card h3 { font-size: 17px; color: var(--navy); }
+.team-card p { font-size: 14px; color: var(--ink-2); margin: 6px 0 16px; flex: 1; }
+.team-act { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+.team-act .btn { width: 100%; }
+
 /* Responsive */
 @media (max-width: 1080px) {
   .who-grid { grid-template-columns: repeat(3, 1fr); }
   .menu > a.wide-only { display: none; }
+}
+@media (max-width: 1080px) {
+  .probs { grid-template-columns: repeat(4, 1fr); }
+  .teams-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 920px) {
   .menu, .top-cta { display: none; }
@@ -254,6 +298,21 @@ section { padding: 84px 0; }
   section { padding: 64px 0; }
 }
 @media (max-width: 640px) {
+  .ask { flex-direction: column; }
+  .ask-in { padding: 0 8px; }
+  .ask .btn { width: 100%; }
+  .ask-modes { gap: 6px; }
+  .ask-modes a { flex: 1; justify-content: center; gap: 5px; padding: 9px 4px; font-size: 13px; white-space: nowrap; }
+  .probs-sec { padding-top: 44px; }
+  .probs { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .prob { padding: 14px 12px; }
+  .prob i { width: 38px; height: 38px; margin-bottom: 6px; }
+  .ways { grid-template-columns: 1fr; gap: 12px; }
+  .way { padding: 18px; display: grid; grid-template-columns: 40px 1fr; column-gap: 12px; }
+  .way i { grid-row: span 3; font-size: 26px; }
+  .way h3 { margin: 0 0 4px; }
+  .way p { margin-bottom: 12px; }
+  .teams-grid { grid-template-columns: 1fr; }
   .finder { grid-template-columns: 1fr; }
   .finder .btn { padding: 14px; }
   .who-grid { grid-template-columns: 1fr; }

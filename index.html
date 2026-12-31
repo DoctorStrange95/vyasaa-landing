@@ -72,7 +72,7 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Do I pay Vyasa to see a doctor?", "acceptedAnswer": { "@type": "Answer", "text": "No. Finding and booking a doctor on Vyasa is free. You pay only the doctor's own consultation fee, directly to the doctor. Vyasa takes no commission." } },
+      { "@type": "Question", "name": "Do I pay Vyasa to see a doctor?", "acceptedAnswer": { "@type": "Answer", "text": "No. You pay only the doctor's own consultation fee, directly to the doctor. Vyasa takes no commission." } },
       { "@type": "Question", "name": "How do phone and video consultations work?", "acceptedAnswer": { "@type": "Answer", "text": "Choose phone or video and tell us the problem. A doctor confirms a time with you. For video you join from your phone with one tap; for a phone consult the doctor calls you." } },
       { "@type": "Question", "name": "How do I get my prescription?", "acceptedAnswer": { "@type": "Answer", "text": "The prescription your doctor writes appears in your Vyasa account under My records, in the same format the doctor prints." } },
       { "@type": "Question", "name": "Are the doctors verified?", "acceptedAnswer": { "@type": "Answer", "text": "Every doctor is approved by the Vyasa team before their profile is shown to the public. Always check the doctor's profile, qualification and registration details before you book." } },
@@ -92,13 +92,13 @@
   <link rel="icon" href="/logo.png" type="image/png" sizes="192x192" />
   <link rel="apple-touch-icon" href="/logo.png" />
   <link rel="preconnect" href="https://vyasa-os-backend.onrender.com" />
-  <link rel="stylesheet" href="home.css?v=20261222" />
+  <link rel="stylesheet" href="home.css?v=20261231" />
 
   <!-- Meta Pixel -->
   <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","4503323229811170");fbq("track","PageView");</script>
   <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4503323229811170&ev=PageView&noscript=1" /></noscript>
   <!-- End Meta Pixel -->
-  <script src="/v.js?v=20261231" defer></script>
+  <script src="/v.js?v=20270101" defer></script>
 </head>
 <body>
 
@@ -108,9 +108,16 @@
     <a href="/" class="brand" aria-label="Vyasa home"><img src="logo.svg" alt="" width="34" height="34" />VYASA</a>
     <nav class="menu" aria-label="Main">
       <a href="/doctors">Find a doctor</a>
-      <a href="#for-doctors">For doctors</a>
-      <a href="#for-clinics" class="wide-only">For clinics</a>
-      <a href="#for-partners">Pharmacies &amp; labs</a>
+      <a href="/consult-online">Consult online</a>
+      <a href="/resources" class="wide-only">Health resources</a>
+      <details class="more">
+        <summary>For care teams</summary>
+        <div class="more-list">
+          <a href="#for-doctors">For doctors<small>OPD, prescriptions and records on your phone</small></a>
+          <a href="#for-clinics">For clinics &amp; hospitals<small>One system for the whole team</small></a>
+          <a href="#for-partners">Pharmacies &amp; labs<small>Orders and bookings from patients near you</small></a>
+        </div>
+      </details>
       <details class="more">
         <summary>More</summary>
         <div class="more-list">
@@ -131,10 +138,11 @@
       </summary>
       <nav class="burger-panel" aria-label="Mobile">
         <a href="/doctors">Find a doctor</a>
+        <a href="/consult-online">Consult online</a>
+        <a href="/resources">Health resources</a>
         <a href="#for-doctors">For doctors</a>
         <a href="#for-clinics">For clinics &amp; hospitals</a>
         <a href="#for-partners">Pharmacies &amp; labs</a>
-        <a href="/resources">Health resources</a>
         <a href="#faq">Questions &amp; answers</a>
         <a href="https://app.vyasaa.com/patient/ask" class="btn btn-primary">Consult now</a>
         <a href="https://app.vyasaa.com/login" class="btn btn-line">Sign in</a>
@@ -151,36 +159,21 @@
     <div>
       <span class="eyebrow"><i aria-hidden="true"></i><span id="live-count">Verified doctors accepting patients</span></span>
       <h1 id="hero-h">See a doctor today: <em>in clinic, on a call, or on video.</em></h1>
-      <p class="hero-sub">Vyasa connects patients with verified doctors, and gives doctors, clinics, pharmacies and labs one connected system, from booking to prescription.</p>
+      <p class="hero-sub">Tell us what's troubling you, for example "fever for 2 days". A verified doctor confirms a time, and your prescription comes to your phone.</p>
 
-      <form class="finder" action="/doctors" method="get" role="search" aria-label="Find a doctor">
-        <label>
-          <span>Speciality</span>
-          <select name="specialty" id="f-spec">
-            <option value="">Any speciality</option>
-            <option>General Medicine</option>
-            <option>Family Medicine</option>
-            <option>Obstetrics &amp; Gynaecology</option>
-            <option>Dermatology</option>
-            <option>Orthopaedics</option>
-            <option>ENT (Otorhinolaryngology)</option>
-          </select>
+      <form class="ask" id="ask" action="https://app.vyasaa.com/patient/ask" method="get" role="search" aria-label="Consult a doctor">
+        <label class="ask-in">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          <span class="sr-only">What's troubling you?</span>
+          <input name="problem" id="ask-problem" maxlength="300" placeholder="What's troubling you?" autocomplete="off" />
         </label>
-        <label>
-          <span>City</span>
-          <input name="city" id="f-city" list="f-cities" placeholder="e.g. Burdwan" autocomplete="address-level2" />
-          <datalist id="f-cities"></datalist>
-        </label>
-        <button class="btn btn-dark" type="submit">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          Find doctors
-        </button>
+        <button class="btn btn-primary" type="submit">Consult now</button>
       </form>
 
-      <div class="hero-or">
-        <span>Not sure whom to see?</span>
-        <a href="https://app.vyasaa.com/patient/ask" class="btn btn-primary btn-sm">Consult now →</a>
-        <a href="https://app.vyasaa.com/patient/ask?mode=video" class="btn-text">Video consult</a>
+      <div class="ask-modes" aria-label="Ways to consult">
+        <a href="https://app.vyasaa.com/patient/ask?mode=phone"><span aria-hidden="true">📞</span>Phone call</a>
+        <a href="https://app.vyasaa.com/patient/ask?mode=video"><span aria-hidden="true">🎥</span>Video</a>
+        <a href="https://app.vyasaa.com/patient/ask"><span aria-hidden="true">🏥</span>Clinic visit</a>
       </div>
 
       <div class="trust">
@@ -217,82 +210,116 @@
   </div>
 </section>
 
-<!-- ───────────────────────── I AM A… ───────────────────────── -->
-<section class="who" aria-labelledby="who-h">
+<!-- ───────────────────────── COMMON PROBLEMS ───────────────────────── -->
+<section class="probs-sec" aria-labelledby="probs-h">
   <div class="wrap">
     <div class="head-row">
       <div>
-        <p class="label">Start here</p>
-        <h2 class="h2" id="who-h">One platform. Choose who you are.</h2>
+        <p class="label">Common problems</p>
+        <h2 class="h2" id="probs-h">What's troubling you?</h2>
       </div>
-      <p class="lead" style="max-width:420px;margin:0">Each account opens the tools made for you, and everyone works on the same patient record.</p>
+      <p class="lead" style="max-width:420px;margin:0">Tap one to start a consult. You can add details before anything goes to a doctor.</p>
     </div>
-    <div class="who-grid">
-      <article class="who-card patient">
-        <div class="who-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></div>
-        <h3>Patient</h3>
-        <p>Book a visit, or consult by phone or video. Your prescriptions and your family's records stay in one place.</p>
-        <div class="who-act">
-          <a class="btn btn-primary btn-sm" href="https://app.vyasaa.com/signup/patient">Create account</a>
-          <a class="btn-text" href="https://app.vyasaa.com/login?as=patient">Sign in</a>
-        </div>
-      </article>
-      <article class="who-card">
-        <div class="who-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg></div>
-        <h3>Doctor</h3>
-        <p>Run your practice from your phone: OPD queue, digital prescriptions, patient records and phone or video consults.</p>
-        <div class="who-act">
-          <a class="btn btn-dark btn-sm" href="https://app.vyasaa.com/register">Create account</a>
-          <a class="btn-text" href="https://app.vyasaa.com/login?as=solo">Sign in</a>
-        </div>
-      </article>
-      <article class="who-card">
-        <div class="who-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2M10 6h4M10 10h4M10 14h4M10 18h4"/></svg></div>
-        <h3>Clinic / Hospital</h3>
-        <p>Several doctors, reception and nurses on one system, with shared records, OPD tokens and billing.</p>
-        <div class="who-act">
-          <a class="btn btn-dark btn-sm" href="https://app.vyasaa.com/org-register">Register clinic</a>
-          <a class="btn-text" href="https://app.vyasaa.com/login?as=clinic">Sign in</a>
-        </div>
-      </article>
-      <article class="who-card">
-        <div class="who-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg></div>
-        <h3>Pharmacy</h3>
-        <p>Receive prescription orders from patients near you, with simple tools for stock and billing.</p>
-        <div class="who-act">
-          <a class="btn btn-line btn-sm" href="https://app.vyasaa.com/signup/pharmacy">Register pharmacy</a>
-          <a class="btn-text" href="https://app.vyasaa.com/login?as=pharmacy">Sign in</a>
-        </div>
-      </article>
-      <article class="who-card">
-        <div class="who-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.5L4.5 19A2 2 0 0 0 6.2 22h11.6a2 2 0 0 0 1.7-3L14 9.5V2M8.5 2h7M7 16h10"/></svg></div>
-        <h3>Lab</h3>
-        <p>Receive test bookings from patients near you and share reports digitally.</p>
-        <div class="who-act">
-          <a class="btn btn-line btn-sm" href="https://app.vyasaa.com/signup/lab">Register lab</a>
-          <a class="btn-text" href="https://app.vyasaa.com/login?as=lab">Sign in</a>
-        </div>
-      </article>
+    <div class="probs">
+      <a class="prob" href="https://app.vyasaa.com/patient/ask?problem=Fever%20and%20body%20ache"><i style="--c:#fee2e2;--i:#b91c1c"><svg viewBox="0 0 24 24"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></svg></i><b>Fever &amp; body ache</b> <span>Consult now →</span></a>
+      <a class="prob" href="https://app.vyasaa.com/patient/ask?problem=Cough%20and%20cold"><i style="--c:#e0f2fe;--i:#0369a1"><svg viewBox="0 0 24 24"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></svg></i><b>Cough &amp; cold</b> <span>Consult now →</span></a>
+      <a class="prob" href="https://app.vyasaa.com/patient/ask?problem=Stomach%20problem"><i style="--c:#fef3c7;--i:#b45309"><svg viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></i><b>Stomach &amp; digestion</b> <span>Consult now →</span></a>
+      <a class="prob" href="https://app.vyasaa.com/patient/ask?problem=Diabetes%20or%20blood%20pressure"><i style="--c:#ede9fe;--i:#6d28d9"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></i><b>Diabetes &amp; BP</b> <span>Consult now →</span></a>
+      <a class="prob" href="https://app.vyasaa.com/patient/ask?problem=Skin%20or%20hair%20problem&amp;specialty=Dermatology"><i style="--c:#fce7f3;--i:#be185d"><svg viewBox="0 0 24 24"><path d="M9.9 14.1 12 21l2.1-6.9L21 12l-6.9-2.1L12 3 9.9 9.9 3 12Z"/></svg></i><b>Skin &amp; hair</b> <span>Consult now →</span></a>
+      <a class="prob" href="https://app.vyasaa.com/patient/ask?problem=Women%27s%20health&amp;specialty=Obstetrics%20%26%20Gynaecology"><i style="--c:#ffe4e6;--i:#be123c"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M12 15v7M9 19h6"/></svg></i><b>Women's health &amp; pregnancy</b> <span>Consult now →</span></a>
+      <a class="prob" href="https://app.vyasaa.com/patient/ask?problem=Child%27s%20health&amp;specialty=Pediatrics"><i style="--c:#dcfce7;--i:#15803d"><svg viewBox="0 0 24 24"><path d="M9 12h.01M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></svg></i><b>Child's health</b> <span>Consult now →</span></a>
+      <a class="prob" href="https://app.vyasaa.com/patient/ask?problem=Joint%20or%20back%20pain&amp;specialty=Orthopaedics"><i style="--c:#f1f5f9;--i:#334155"><svg viewBox="0 0 24 24"><path d="M17 10c.7-.7 1.7 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .8.7 1.8 0 2.5l-7 7c-.7.7-1.7 0-2.5 0a2.5 2.5 0 0 0 0 5c.3 0 .5.2.5.5a2.5 2.5 0 1 0 5 0c0-.8-.7-1.8 0-2.5Z"/></svg></i><b>Joint, back &amp; bone pain</b> <span>Consult now →</span></a>
+      <a class="prob" href="https://app.vyasaa.com/patient/ask?problem=Eye%20problem&amp;specialty=Ophthalmology"><i style="--c:#ccfbf1;--i:#0f766e"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></i><b>Eye problems</b> <span>Consult now →</span></a>
+      <a class="prob" href="https://app.vyasaa.com/patient/ask?problem=Ear%2C%20nose%20or%20throat%20problem&amp;specialty=ENT%20(Otorhinolaryngology)"><i style="--c:#ffedd5;--i:#c2410c"><svg viewBox="0 0 24 24"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></svg></i><b>Ear, nose &amp; throat</b> <span>Consult now →</span></a>
+      <a class="prob" href="https://app.vyasaa.com/patient/ask?problem=Stress%2C%20sleep%20or%20mood"><i style="--c:#e0e7ff;--i:#4338ca"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></i><b>Stress, sleep &amp; mood</b> <span>Consult now →</span></a>
+      <a class="prob prob-else" href="https://app.vyasaa.com/patient/ask"><i style="--c:#fff;--i:#0f766e"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></i><b>Something else</b> <span>Tell the doctor →</span></a>
     </div>
   </div>
 </section>
 
-<!-- ───────────────────────── WHY VYASA (the story) ───────────────────────── -->
-<section class="how" aria-labelledby="story-h">
+<!-- ───────────────────────── WAYS TO CONSULT ───────────────────────── -->
+<section class="how" aria-labelledby="ways-h">
   <div class="wrap">
-    <p class="label">Why Vyasa</p>
-    <h2 class="h2" id="story-h">Your care should remember you.</h2>
-    <p class="lead">Every family knows the plastic folder of old prescriptions and reports, carried from one doctor to the next. On Vyasa, your doctor, your chemist and your lab see the same story, so you can put that folder down.</p>
-    <div class="steps" style="margin-top:28px">
-      <div class="step"><h3>You consult</h3><p>In clinic, on a call or on video. The doctor already knows your history.</p></div>
-      <div class="step"><h3>The chemist reads it clearly</h3><p>Your prescription is typed and reaches the pharmacy you choose.</p></div>
-      <div class="step"><h3>The lab sends it back</h3><p>Your report goes to your doctor and to your phone, not lost in a chat.</p></div>
-      <div class="step"><h3>Your story travels with you</h3><p>The next doctor starts where the last one stopped.</p></div>
+    <p class="label">Your choice</p>
+    <h2 class="h2" id="ways-h">See the doctor the way that suits you</h2>
+    <div class="ways">
+      <a class="way" href="https://app.vyasaa.com/patient/ask">
+        <i aria-hidden="true">🏥</i>
+        <h3>Visit a clinic</h3>
+        <p>Pick a day and time. A doctor near you confirms, and you walk in at your time.</p>
+        <span class="btn btn-line btn-sm">Book a clinic visit</span>
+      </a>
+      <a class="way" href="https://app.vyasaa.com/patient/ask?mode=phone">
+        <i aria-hidden="true">📞</i>
+        <h3>Talk on a call</h3>
+        <p>The doctor calls you at the confirmed time. Nothing to install, no travel.</p>
+        <span class="btn btn-line btn-sm">Request a call</span>
+      </a>
+      <a class="way" href="https://app.vyasaa.com/patient/ask?mode=video">
+        <i aria-hidden="true">🎥</i>
+        <h3>Video consult</h3>
+        <p>See the doctor face to face from your phone, with one tap when it's time.</p>
+        <span class="btn btn-line btn-sm">Request a video consult</span>
+      </a>
     </div>
-    <div class="how-cta">
-      <a href="/why-vyasa" class="btn btn-dark">Read our story</a>
-      <a href="/find" class="btn btn-line">Find care near you</a>
-      <a href="/consult-online" class="btn-text">Consult a doctor online →</a>
+    <div class="ways-more">
+      <span>Want a particular doctor?</span>
+      <a href="/doctors" class="btn-text">Find doctors by name, speciality or city →</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <span>New to Vyasa?</span>
+      <a href="https://app.vyasaa.com/signup/patient" class="btn-text">Create a patient account</a>
+      <a href="https://app.vyasaa.com/login?as=patient" class="btn-text">Sign in</a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── DOCTORS ───────────────────────── -->
+<section aria-labelledby="docs-h">
+  <div class="wrap">
+    <div class="head-row" style="margin-bottom:22px">
+      <div>
+        <p class="label">Doctors on Vyasa</p>
+        <h2 class="h2" id="docs-h">Meet doctors accepting patients</h2>
+      </div>
+      <a href="/doctors" class="btn btn-line btn-sm">See all doctors →</a>
+    </div>
+
+    <form class="finder" action="/doctors" method="get" role="search" aria-label="Find a doctor">
+      <label>
+        <span>Speciality</span>
+        <select name="specialty" id="f-spec">
+          <option value="">Any speciality</option>
+          <option>General Medicine</option>
+          <option>Family Medicine</option>
+          <option>Obstetrics &amp; Gynaecology</option>
+          <option>Dermatology</option>
+          <option>Orthopaedics</option>
+          <option>ENT (Otorhinolaryngology)</option>
+        </select>
+      </label>
+      <label>
+        <span>City</span>
+        <input name="city" id="f-city" list="f-cities" placeholder="e.g. Burdwan" autocomplete="address-level2" />
+        <datalist id="f-cities"></datalist>
+      </label>
+      <button class="btn btn-dark" type="submit">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        Find doctors
+      </button>
+    </form>
+
+    <div class="docs-strip" id="docs" role="group" aria-label="Doctors" aria-busy="true" style="margin-top:22px">
+      <div class="doc-skel"></div><div class="doc-skel"></div><div class="doc-skel"></div><div class="doc-skel"></div>
+    </div>
+    <div class="chips" aria-label="Browse by speciality">
+      <a href="/doctors?specialty=General%20Medicine">General medicine</a>
+      <a href="/doctors?specialty=Family%20Medicine">Family medicine</a>
+      <a href="/doctors?specialty=Dermatology">Skin</a>
+      <a href="/doctors?specialty=Obstetrics%20%26%20Gynaecology">Women's health</a>
+      <a href="/doctors?specialty=Orthopaedics">Bones &amp; joints</a>
+      <a href="/doctors?specialty=Ophthalmology">Eyes</a>
+      <a href="/doctors?specialty=Ayurveda">Ayurveda</a>
+      <a href="/doctors">All specialities →</a>
     </div>
   </div>
 </section>
@@ -305,8 +332,8 @@
     <p class="lead">See a doctor in a few taps: in clinic, on a call or on video.</p>
     <div class="steps" style="margin-top:34px">
       <div class="step">
-        <h3>Choose how</h3>
-        <p>Tell us the problem and pick the way you want to consult.</p>
+        <h3>Tell us the problem</h3>
+        <p>In your own words, and pick the way you want to consult.</p>
         <div class="modes"><span>🏥 In clinic</span><span>📞 Phone</span><span>🎥 Video</span></div>
       </div>
       <div class="step">
@@ -329,115 +356,22 @@
   </div>
 </section>
 
-<!-- ───────────────────────── DOCTORS ───────────────────────── -->
-<section aria-labelledby="docs-h">
+<!-- ───────────────────────── WHY VYASA (the story) ───────────────────────── -->
+<section aria-labelledby="story-h">
   <div class="wrap">
-    <div class="head-row" style="margin-bottom:22px">
-      <div>
-        <p class="label">Doctors on Vyasa</p>
-        <h2 class="h2" id="docs-h">Meet doctors accepting patients</h2>
-      </div>
-      <a href="/doctors" class="btn btn-line btn-sm">See all doctors →</a>
+    <p class="label">Why Vyasa</p>
+    <h2 class="h2" id="story-h">Your care should remember you.</h2>
+    <p class="lead">Every family knows the plastic folder of old prescriptions and reports, carried from one doctor to the next. On Vyasa, your doctor, your chemist and your lab see the same story, so you can put that folder down.</p>
+    <div class="steps" style="margin-top:28px">
+      <div class="step"><h3>You consult</h3><p>In clinic, on a call or on video. The doctor already knows your history.</p></div>
+      <div class="step"><h3>The chemist reads it clearly</h3><p>Your prescription is typed and reaches the pharmacy you choose.</p></div>
+      <div class="step"><h3>The lab sends it back</h3><p>Your report goes to your doctor and to your phone, not lost in a chat.</p></div>
+      <div class="step"><h3>Your story travels with you</h3><p>The next doctor starts where the last one stopped.</p></div>
     </div>
-    <div class="docs-strip" id="docs" role="group" aria-label="Doctors" aria-busy="true">
-      <div class="doc-skel"></div><div class="doc-skel"></div><div class="doc-skel"></div><div class="doc-skel"></div>
-    </div>
-    <div class="chips" aria-label="Browse by speciality">
-      <a href="/doctors?specialty=General%20Medicine">General medicine</a>
-      <a href="/doctors?specialty=Family%20Medicine">Family medicine</a>
-      <a href="/doctors?specialty=Dermatology">Skin</a>
-      <a href="/doctors?specialty=Obstetrics%20%26%20Gynaecology">Women's health</a>
-      <a href="/doctors?specialty=Orthopaedics">Bones &amp; joints</a>
-      <a href="/doctors?specialty=Ophthalmology">Eyes</a>
-      <a href="/doctors?specialty=Ayurveda">Ayurveda</a>
-      <a href="/doctors">All specialities →</a>
-    </div>
-  </div>
-</section>
-
-<!-- ───────────────────────── FOR DOCTORS ───────────────────────── -->
-<section class="pro" id="for-doctors" aria-labelledby="pro-h">
-  <div class="wrap pro-grid">
-    <div>
-      <p class="label">For doctors</p>
-      <h2 class="h2" id="pro-h">Your whole practice, on your phone.</h2>
-      <p class="lead">From the first booking to the final prescription, every step is in one place and saved to the same patient record.</p>
-      <div class="feats">
-        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>Today's OPD</h3><p>Tokens, waiting list and who's next, the same on every device.</p></div>
-        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Digital prescriptions</h3><p>Write quickly, print or share. The patient gets the same copy.</p></div>
-        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>Patient records</h3><p>Visits, vitals, allergies and history together in one record.</p></div>
-        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>Phone &amp; video consults</h3><p>See patients on a call or video, and get paid directly.</p></div>
-        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Booking page &amp; QR</h3><p>Your own link and clinic QR code. Patients book, you confirm.</p></div>
-        <div class="feat"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>Billing</h3><p>Simple bills and payments for your patients.</p></div>
-      </div>
-      <div class="pro-cta">
-        <a href="https://app.vyasaa.com/register" class="btn btn-primary">Create doctor account</a>
-        <a href="https://app.vyasaa.com/login?as=solo" class="btn btn-line">Sign in</a>
-      </div>
-    </div>
-
-    <div class="opd" aria-hidden="true">
-      <div class="opd-h"><div><b>Today's OPD</b><br /><small>Monday · Main clinic</small></div><small>Illustration</small></div>
-      <div class="opd-stats">
-        <div><b>18</b>Today</div><div><b>3</b>Waiting</div><div><b>5</b>Booked</div><div><b>10</b>Done</div>
-      </div>
-      <div class="opd-row">
-        <div class="opd-tok"><small>Token</small>11</div>
-        <div class="opd-who"><b>Patient A · 34y F</b><span>Fever 3 days · Returning</span></div>
-        <span class="opd-go">Start</span>
-      </div>
-      <div class="opd-row">
-        <div class="opd-tok"><small>Token</small>12</div>
-        <div class="opd-who"><b>Patient B · 61y M</b><span>BP follow-up · <span style="color:#b91c1c;font-weight:600">Allergy: Sulfa</span></span></div>
-        <span class="opd-tag" style="background:#f1f5f9;color:#475569">Waiting 12 min</span>
-      </div>
-      <div class="opd-row">
-        <div class="opd-tok vid"><small>Video</small>6:30</div>
-        <div class="opd-who"><b>Patient C · 27y F</b><span>Skin rash · Video consult</span></div>
-        <span class="opd-tag" style="background:#ede9fe;color:#5b21b6">Join</span>
-      </div>
-      <div class="opd-row">
-        <div class="opd-tok" style="background:#dcfce7;color:#166534"><small>Done</small>✓</div>
-        <div class="opd-who"><b>Patient D · 45y M</b><span>Phone consult</span></div>
-        <span class="opd-tag" style="background:#dcfce7;color:#166534">Paid ₹300</span>
-      </div>
-      <div class="opd-note">What a doctor sees on Vyasa</div>
-    </div>
-  </div>
-</section>
-
-<!-- ───────────────────────── CLINICS + PARTNERS ───────────────────────── -->
-<section aria-label="Clinics, pharmacies and labs">
-  <div class="wrap duo">
-    <div class="panel" id="for-clinics">
-      <p class="label">For clinics &amp; hospitals</p>
-      <h3>One system for the whole team</h3>
-      <p>Doctors, reception and nurses each get the screens they need, all working on the same patients.</p>
-      <ul class="ticks">
-        <li>Many doctors and many clinics under one organisation</li>
-        <li>Reception registers and gives tokens; doctors see the queue</li>
-        <li>One record per patient across your clinics</li>
-        <li>Online booking requests, schedule and billing</li>
-      </ul>
-      <div class="panel-act">
-        <a href="https://app.vyasaa.com/org-register" class="btn btn-dark">Register your clinic</a>
-        <a href="https://app.vyasaa.com/login?as=clinic" class="btn-text">Sign in</a>
-      </div>
-    </div>
-    <div class="panel tint" id="for-partners">
-      <p class="label">For pharmacies &amp; labs</p>
-      <h3>Join the care network</h3>
-      <p>Be found by patients near you, and run your counter with simple tools.</p>
-      <ul class="ticks">
-        <li>Prescription orders and test bookings from patients near you</li>
-        <li>Stock and GST billing for pharmacies</li>
-        <li>Digital reports for labs</li>
-      </ul>
-      <div class="panel-act">
-        <a href="https://app.vyasaa.com/signup/pharmacy" class="btn btn-dark">Register pharmacy</a>
-        <a href="https://app.vyasaa.com/signup/lab" class="btn btn-line">Register lab</a>
-        <a href="/pharmacy" class="btn-text" aria-label="Learn more about Vyasa for pharmacies and labs">Learn more</a>
-      </div>
+    <div class="how-cta">
+      <a href="/why-vyasa" class="btn btn-dark">Read our story</a>
+      <a href="/find" class="btn btn-line">Find care near you</a>
+      <a href="/consult-online" class="btn-text">Consult a doctor online →</a>
     </div>
   </div>
 </section>
@@ -455,12 +389,61 @@
       </div>
     </div>
     <div class="faq">
-      <details open><summary>Do I pay Vyasa to see a doctor?</summary><p>No. Finding and booking a doctor on Vyasa is free. You pay only the doctor's own consultation fee, directly to the doctor. Vyasa takes no commission.</p></details>
+      <details open><summary>Do I pay Vyasa to see a doctor?</summary><p>No. You pay only the doctor's own consultation fee, directly to the doctor. Vyasa takes no commission.</p></details>
       <details><summary>How do phone and video consultations work?</summary><p>Choose phone or video and tell us the problem. A doctor confirms a time with you. For video you join from your phone with one tap; for a phone consult the doctor calls you.</p></details>
       <details><summary>How do I get my prescription?</summary><p>The prescription your doctor writes appears in your Vyasa account under My records, in the same format the doctor prints.</p></details>
       <details><summary>Are the doctors verified?</summary><p>Every doctor is approved by the Vyasa team before their profile is shown to the public. Always check the doctor's profile, qualification and registration details before you book.</p></details>
       <details><summary>I am a doctor. What do I need to start?</summary><p>An email address. Create your account, add your clinic, timings and fee, and you get a booking page and QR code to share. Run your OPD, prescriptions and patient records from your phone or computer.</p></details>
       <details><summary>Can pharmacies and labs join Vyasa?</summary><p>Yes. Pharmacies and labs can sign up and, once verified by our team, receive orders and bookings from patients near them.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── FOR CARE TEAMS ───────────────────────── -->
+<section class="teams" id="for-care-teams" aria-labelledby="teams-h">
+  <div class="wrap">
+    <div class="head-row">
+      <div>
+        <p class="label">For care teams</p>
+        <h2 class="h2" id="teams-h">Doctors, clinics, pharmacies and labs</h2>
+      </div>
+      <p class="lead" style="max-width:440px;margin:0">Run your work on Vyasa and be found by patients near you. Everyone works on the same patient record.</p>
+    </div>
+    <div class="teams-grid">
+      <article class="team-card" id="for-doctors">
+        <h3>Doctors</h3>
+        <p>Your practice on your phone: OPD queue, digital prescriptions, patient records, phone and video consults, and your own booking page and QR.</p>
+        <div class="team-act">
+          <a class="btn btn-dark btn-sm" href="https://app.vyasaa.com/register">Create doctor account</a>
+          <a class="btn-text" href="https://app.vyasaa.com/login?as=solo">Sign in</a>
+        </div>
+      </article>
+      <article class="team-card" id="for-clinics">
+        <h3>Clinics &amp; hospitals</h3>
+        <p>Doctors, reception and nurses on one system: OPD tokens, one record per patient across your clinics, booking requests and billing.</p>
+        <div class="team-act">
+          <a class="btn btn-dark btn-sm" href="https://app.vyasaa.com/org-register">Register your clinic</a>
+          <a class="btn-text" href="https://app.vyasaa.com/login?as=clinic">Sign in</a>
+        </div>
+      </article>
+      <article class="team-card" id="for-partners">
+        <h3>Pharmacies</h3>
+        <p>Prescription orders from patients near you, with simple stock and GST billing.</p>
+        <div class="team-act">
+          <a class="btn btn-line btn-sm" href="https://app.vyasaa.com/signup/pharmacy">Register pharmacy</a>
+          <a class="btn-text" href="https://app.vyasaa.com/login?as=pharmacy">Sign in</a>
+          <a class="btn-text" href="/pharmacy" aria-label="Learn more about Vyasa for pharmacies">Learn more</a>
+        </div>
+      </article>
+      <article class="team-card">
+        <h3>Labs</h3>
+        <p>Test bookings from patients near you, and reports shared digitally with the patient and the doctor.</p>
+        <div class="team-act">
+          <a class="btn btn-line btn-sm" href="https://app.vyasaa.com/signup/lab">Register lab</a>
+          <a class="btn-text" href="https://app.vyasaa.com/login?as=lab">Sign in</a>
+          <a class="btn-text" href="/labs" aria-label="Learn more about Vyasa for labs">Learn more</a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -569,7 +552,7 @@
       var a = el('a', 'doc');
       a.href = APP + '/dr/' + encodeURIComponent(d.profileSlug || '');
       var ph = el('div', 'doc-ph'); var src = safeImg(d.profilePhotoUrl);
-      if (src) { var img = el('img'); img.src = src; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 320; img.height = 240; ph.appendChild(img); } else { ph.textContent = initials(d.name); }
+      if (src) { var img = el('img'); img.onload = function () { if (this.naturalHeight > this.naturalWidth * 1.8) this.classList.add('tall'); }; img.src = src; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 320; img.height = 240; ph.appendChild(img); } else { ph.textContent = initials(d.name); }
       var b = el('div', 'doc-b');
       b.appendChild(el('div', 'doc-n', drName(d.name)));
       b.appendChild(el('div', 'doc-s', d.specialty || 'Doctor'));
@@ -622,6 +605,14 @@
     var dl = document.getElementById('f-cities');
     uniqTrim(f.cities).forEach(function (c) { var o = document.createElement('option'); o.value = c; dl.appendChild(o); });
   }).catch(function () {});
+
+  // "What's troubling you?": an empty box just opens the consult form.
+  document.getElementById('ask').addEventListener('submit', function (e) {
+    var v = document.getElementById('ask-problem').value.trim();
+    if (v) return;
+    e.preventDefault();
+    location.href = APP + '/patient/ask';
+  });
 
   // Don't send empty fields to the directory.
   document.querySelector('.finder').addEventListener('submit', function (e) {

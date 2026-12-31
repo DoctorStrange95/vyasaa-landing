@@ -115,5 +115,16 @@
         send('web_tap', { kind: kind || 'app', to: url.pathname.slice(0, 80), label: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 40) });
       } catch (err) { /* never matters */ }
     }, true);
+    // The homepage "What's troubling you?" box is a form, not a link: note that it was used,
+    // never what was typed.
+    document.addEventListener('submit', function (e) {
+      try {
+        var f = e.target;
+        var url = new URL(f.getAttribute('action') || '', location.href);
+        if (url.hostname !== 'app.vyasaa.com') return;
+        var kind = kindOf(url);
+        if (kind) send('web_tap', { kind: kind, to: url.pathname.slice(0, 80), label: 'Problem box' });
+      } catch (err) { /* never matters */ }
+    }, true);
   } catch (e) { /* tracking must never break the page */ }
 })();

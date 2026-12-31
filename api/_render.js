@@ -127,7 +127,7 @@ function page({ title, description, canonical, body, schema = [], noindex = fals
   <link rel="apple-touch-icon" href="/logo.png" />
   <link rel="stylesheet" href="/${s.css}" />
   <link rel="stylesheet" href="/places.css?v=20261222" />
-  <script src="/v.js?v=20261231" defer></script>
+  <script src="/v.js?v=20270101" defer></script>
   ${schema.map(ld).join('\n  ')}
 </head>
 <body>

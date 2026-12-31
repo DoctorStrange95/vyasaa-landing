@@ -41,6 +41,24 @@ createServer(async (req, res) => {
     return;
   }
 
+  // Visit events (/v.js → /api/v). Locally they go only to a test server named in
+  // VYASA_TRACK_ORIGIN — never to the live one; without it they are dropped.
+  // VYASA_TEST_CITY stands in for the city Vercel adds on the real site.
+  if (url.pathname === '/api/v' && req.method === 'POST') {
+    const chunks = [];
+    for await (const chunk of req) chunks.push(chunk);
+    const target = process.env.VYASA_TRACK_ORIGIN;
+    if (target && /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(target)) {
+      await fetch(`${target}/api/events/batch`, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'user-agent': req.headers['user-agent'] || '', 'x-vy-city': encodeURIComponent(process.env.VYASA_TEST_CITY || ''), 'x-vy-edge': 'web' },
+        body: Buffer.concat(chunks),
+      }).catch(() => {});
+    }
+    res.writeHead(204); res.end();
+    return;
+  }
+
   // Pages built from the live directory (api/_render.js), as on Vercel.
   if (/^\/(find|why-vyasa|team|consult-online|sitemap-places\.xml)$|^\/(doctors-in|specialists|pharmacies-in|labs-in)\//.test(url.pathname)) {
     try {

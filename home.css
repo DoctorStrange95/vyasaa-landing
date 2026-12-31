@@ -278,6 +278,9 @@ section { padding: 84px 0; }
 .team-act { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
 .team-act .btn { width: 100%; }
 
+.hero-find { margin-top: 22px; }
+.hero-find p { font-size: 13.5px; font-weight: 600; color: var(--muted); margin-bottom: 8px; }
+.hero-find .finder { margin-top: 0; }
 /* Responsive */
 @media (max-width: 1080px) {
   .who-grid { grid-template-columns: repeat(3, 1fr); }

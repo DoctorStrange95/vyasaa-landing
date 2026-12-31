@@ -176,6 +176,33 @@
         <a href="https://app.vyasaa.com/patient/ask"><span aria-hidden="true">🏥</span>Clinic visit</a>
       </div>
 
+      <div class="hero-find">
+        <p>Or find a doctor in your city or state</p>
+        <form class="finder" action="/doctors" method="get" role="search" aria-label="Find a doctor by city or state">
+          <label>
+            <span>Speciality</span>
+            <select name="specialty">
+              <option value="">Any speciality</option>
+              <option>General Medicine</option>
+              <option>Family Medicine</option>
+              <option>Obstetrics &amp; Gynaecology</option>
+              <option>Dermatology</option>
+              <option>Orthopaedics</option>
+              <option>ENT (Otorhinolaryngology)</option>
+            </select>
+          </label>
+          <label>
+            <span>City or state</span>
+            <input name="city" list="f-places" placeholder="e.g. Delhi or Bihar" autocomplete="address-level2" />
+          <datalist id="f-places"></datalist>
+          </label>
+          <button class="btn btn-dark" type="submit">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            Find doctors
+          </button>
+        </form>
+      </div>
+
       <div class="trust">
         <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><b>Approved</b> doctor profiles</span>
         <span><i class="rupee" aria-hidden="true">₹</i><b>Zero</b> commission</span>
@@ -287,7 +314,7 @@
     <form class="finder" action="/doctors" method="get" role="search" aria-label="Find a doctor">
       <label>
         <span>Speciality</span>
-        <select name="specialty" id="f-spec">
+        <select name="specialty">
           <option value="">Any speciality</option>
           <option>General Medicine</option>
           <option>Family Medicine</option>
@@ -298,9 +325,8 @@
         </select>
       </label>
       <label>
-        <span>City</span>
-        <input name="city" id="f-city" list="f-cities" placeholder="e.g. Burdwan" autocomplete="address-level2" />
-        <datalist id="f-cities"></datalist>
+        <span>City or state</span>
+        <input name="city" list="f-places" placeholder="e.g. Delhi or Bihar" autocomplete="address-level2" />
       </label>
       <button class="btn btn-dark" type="submit">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -567,6 +593,7 @@
     strip.setAttribute('aria-busy', 'false');
   }
 
+  var STATES = []; // filled from the doctor list below
   var KEY = 'vyasa_home_doctors_v2', TTL = 3600e3;
   try { var c = JSON.parse(localStorage.getItem(KEY) || 'null'); if (c && Date.now() - c.ts < TTL && c.data.length) render(c.data); } catch (e) {}
 
@@ -597,13 +624,16 @@
     var f = d.filters || {};
     var specs = uniqTrim(f.specialties).filter(function (s) { return s.length > 3 && s.length <= 40; });
     if (specs.length) {
-      var sel = document.getElementById('f-spec'), keep = sel.value;
-      sel.length = 1;
-      specs.forEach(function (s) { sel.appendChild(new Option(s, s)); });
-      sel.value = keep;
+      document.querySelectorAll('.finder select[name=specialty]').forEach(function (sel) {
+        var keep = sel.value;
+        sel.length = 1;
+        specs.forEach(function (s) { sel.appendChild(new Option(s, s)); });
+        sel.value = keep;
+      });
     }
-    var dl = document.getElementById('f-cities');
-    uniqTrim(f.cities).forEach(function (c) { var o = document.createElement('option'); o.value = c; dl.appendChild(o); });
+    STATES = uniqTrim(f.states);
+    var dl = document.getElementById('f-places');
+    uniqTrim(f.cities).concat(STATES).forEach(function (c) { var o = document.createElement('option'); o.value = c; dl.appendChild(o); });
   }).catch(function () {});
 
   // "What's troubling you?": an empty box just opens the consult form.
@@ -614,13 +644,17 @@
     location.href = APP + '/patient/ask';
   });
 
-  // Don't send empty fields to the directory.
-  document.querySelector('.finder').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var q = new URLSearchParams();
-    var s = document.getElementById('f-spec').value, c = document.getElementById('f-city').value.trim();
-    if (s) q.set('specialty', s); if (c) q.set('city', c);
-    location.href = '/doctors' + (q.toString() ? '?' + q.toString() : '');
+  // Don't send empty fields to the directory. A state (e.g. "West Bengal") searches the whole state.
+  document.querySelectorAll('.finder').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var q = new URLSearchParams();
+      var s = form.querySelector('select[name=specialty]').value, c = form.querySelector('input[name=city]').value.trim();
+      var state = STATES.filter(function (x) { return x.toLowerCase() === c.toLowerCase(); })[0];
+      if (s) q.set('specialty', s);
+      if (state) q.set('state', state); else if (c) q.set('city', c);
+      location.href = '/doctors' + (q.toString() ? '?' + q.toString() : '');
+    });
   });
 })();
 </script>

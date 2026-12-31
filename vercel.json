@@ -74,6 +74,9 @@
     "api/pages.js": {
       "maxDuration": 60,
       "includeFiles": "index.html"
+    },
+    "api/v.js": {
+      "maxDuration": 60
     }
   }
 }

@@ -29,8 +29,9 @@ module.exports = async (req, res) => {
           'x-vy-edge': 'web',
         },
         body,
-        // The server may be waking up; a visit that can't be noted in time is just skipped.
-        signal: AbortSignal.timeout(8000),
+        // The server sleeps when idle and can take about a minute to wake: wait for it
+        // (the visitor doesn't — their browser sent this in the background).
+        signal: AbortSignal.timeout(55000),
       });
     } catch { /* never matters to the visitor */ }
   }

@@ -552,7 +552,7 @@
       var a = el('a', 'doc');
       a.href = APP + '/dr/' + encodeURIComponent(d.profileSlug || '');
       var ph = el('div', 'doc-ph'); var src = safeImg(d.profilePhotoUrl);
-      if (src) { var img = el('img'); img.onload = function () { if (this.naturalHeight > this.naturalWidth * 1.8) this.classList.add('tall'); }; img.src = src; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 320; img.height = 240; ph.appendChild(img); } else { ph.textContent = initials(d.name); }
+      if (src) { var img = el('img'); img.onload = function () { if (this.naturalHeight > this.naturalWidth * 1.8) this.classList.add('tall'); }; img.onerror = function () { ph.textContent = initials(d.name); }; img.src = src; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 320; img.height = 240; ph.appendChild(img); } else { ph.textContent = initials(d.name); }
       var b = el('div', 'doc-b');
       b.appendChild(el('div', 'doc-n', drName(d.name)));
       b.appendChild(el('div', 'doc-s', d.specialty || 'Doctor'));

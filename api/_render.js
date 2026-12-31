@@ -128,6 +128,11 @@ function page({ title, description, canonical, body, schema = [], noindex = fals
   <link rel="stylesheet" href="/${s.css}" />
   <link rel="stylesheet" href="/places.css?v=20261222" />
   <script src="/v.js?v=20270101" defer></script>
+  <!-- Doctor photos: a very tall one (a phone screenshot with black bands) is centred on the face, others stay as they are;
+       one that fails to load shows the doctor's initials instead of a broken picture. -->
+  <script>(function(){function ph(e){var i=e.target;return i&&i.tagName==='IMG'&&i.closest&&i.closest('.doc-ph,.directory-avatar')?i:null}
+document.addEventListener('load',function(e){var i=ph(e);if(i&&i.naturalHeight>i.naturalWidth*1.8)i.classList.add('tall')},true);
+document.addEventListener('error',function(e){var i=ph(e);if(!i)return;var n=String(i.alt||'').replace(/^\\s*(dr(\\.\\s*|\\s+))+/i,'').replace(/\\(.*?\\)/g,'').split(/\\s+/).filter(Boolean).map(function(w){return w[0]}).join('').slice(0,2).toUpperCase();var s=document.createElement('span');s.textContent=n;i.replaceWith(s)},true)})();</script>
   ${schema.map(ld).join('\n  ')}
 </head>
 <body>

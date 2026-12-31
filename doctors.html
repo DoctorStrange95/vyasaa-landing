@@ -20,12 +20,17 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="icon" href="/logo.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css?v=20260725e" />
+  <link rel="stylesheet" href="styles.css?v=20270101" />
   <!-- Meta Pixel -->
   <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","4503323229811170");fbq("track","PageView");</script>
   <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4503323229811170&ev=PageView&noscript=1" /></noscript>
   <!-- End Meta Pixel -->
   <script src="/v.js?v=20270101" defer></script>
+  <!-- Doctor photos: a very tall one (a phone screenshot with black bands) is centred on the face, others stay as they are;
+       one that fails to load shows the doctor's initials instead of a broken picture. -->
+  <script>(function(){function ph(e){var i=e.target;return i&&i.tagName==='IMG'&&i.closest&&i.closest('.doc-ph,.directory-avatar')?i:null}
+document.addEventListener('load',function(e){var i=ph(e);if(i&&i.naturalHeight>i.naturalWidth*1.8)i.classList.add('tall')},true);
+document.addEventListener('error',function(e){var i=ph(e);if(!i)return;var n=String(i.alt||'').replace(/^\s*(dr(\.\s*|\s+))+/i,'').replace(/\(.*?\)/g,'').split(/\s+/).filter(Boolean).map(function(w){return w[0]}).join('').slice(0,2).toUpperCase();var s=document.createElement('span');s.textContent=n;i.replaceWith(s)},true)})();</script>
 </head>
 <body class="directory-page light-preview">
   <nav class="nav"><div class="nav-inner">
